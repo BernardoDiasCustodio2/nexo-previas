@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RY Cursos Livres · Aprenda. Pratique. Evolua.</title>
+<meta name="description" content="Cursos livres teórico-práticos para a área da saúde no Shopping Nova América (RJ). Punção venosa, coleta de sangue, injetáveis, preparo de medicamentos, sutura e mais. Materiais inclusos e vagas limitadas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="../img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--font-display:"Anton",sans-serif;--font-sans:"Onest",sans-serif;--background:#08080a;--foreground:#f3f1ea;--surface:#111114;--surface-2:#17171b;--muted:#8a887f;--line:rgba(243,241,234,.1);--line-strong:rgba(243,241,234,.22);--accent:#ff5a1f;--accent-2:#ff7a3d;--gutter:2.5rem;--section:9rem;--expo:cubic-bezier(.16,1,.3,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+img,video{display:block;max-width:100%}ul{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+html{font-size:16px;background:#08080a}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}:root{--gutter:16px;--section:6rem}}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:#08080a;color:#f3f1ea;font-family:var(--font-sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;font-size:1.0625rem;line-height:1.6}
+::selection{background:var(--accent);color:#08080a}
+main{position:relative;width:100%;overflow-x:hidden}
+.disp{font-family:var(--font-display);text-transform:uppercase;letter-spacing:-.01em;font-weight:400}
+.eyebrow{display:flex;align-items:center;gap:.75rem;font-size:.8125rem;line-height:1.2;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.eyebrow:before{content:"";width:.5rem;height:.5rem;border-radius:9999px;background:var(--accent);flex:none}
+.sec{padding:var(--section) var(--gutter)}
+.muted{color:var(--muted)}
+/* reveal helpers */
+.ln{display:block;overflow:hidden;padding-bottom:.04em}
+.ln>span{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .9s var(--expo),opacity .9s var(--expo)}
+.in-view .ln>span,.ln.in-view>span{transform:none;opacity:1}
+.fu{opacity:0;transform:translateY(2.2rem);transition:opacity .6s var(--expo),transform .6s var(--expo)}
+.fu.in-view{opacity:1;transform:none}
+/* preloader */
+#pre{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.75rem;padding:var(--gutter);transition:transform .65s cubic-bezier(.22,1,.36,1)}
+#pre:before{content:"";position:absolute;inset:0;z-index:-10;background:var(--background)}
+#pre .lbl,#pre .cnt{transition:opacity .3s}
+#pre .lbl{font-family:var(--font-display);font-size:1.75rem;text-transform:uppercase;line-height:1;letter-spacing:-.01em}
+#pre .cnt{font-family:var(--font-display);font-size:7.5rem;line-height:1;font-variant-numeric:tabular-nums}
+#pre .cnt i{font-style:normal;color:var(--accent)}
+#pre.fade .lbl,#pre.fade .cnt{opacity:0}#pre.wipe{transform:translateY(-100%)}#pre.done{pointer-events:none;visibility:hidden}
+@media (min-width:640px){#pre{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:1rem}}
+/* nav */
+header{position:fixed;inset-inline:0;top:0;z-index:50;pointer-events:none;transition:background .4s}
+header.solid{background:linear-gradient(to bottom,rgba(8,8,10,.92),rgba(8,8,10,0))}
+header nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;padding:1.5rem var(--gutter)}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand .mono{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:9999px;border:1px solid var(--line-strong);overflow:hidden}
+.brand .mono img{width:100%;height:100%;object-fit:cover}
+.brand span{font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);display:none}
+@media (min-width:640px) and (max-width:767px),(min-width:1280px){.brand span{display:inline}}
+.links{display:none;gap:2.5rem}
+.links a{position:relative;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.links a:after{content:"";position:absolute;bottom:-.25rem;left:0;height:1px;width:0;background:var(--accent);transition:width .35s var(--expo)}
+.links a:hover{color:var(--foreground)}.links a:hover:after{width:100%}
+.navcta{display:none;align-items:center;gap:.6rem;height:2.75rem;padding:0 1.25rem;border-radius:9999px;background:var(--accent);color:#08080a;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;transition:background .3s}
+.navcta:hover{background:var(--foreground)}
+.navcta svg{width:1.1rem;height:1.1rem}
+@media (min-width:768px){.links,.navcta{display:flex}.burger{display:none!important}}
+.burger{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.375rem;width:2.5rem;height:2.5rem;position:relative;z-index:60}
+.burger b{display:block;height:.125rem;width:1.5rem;background:var(--foreground);transition:transform .35s var(--expo),opacity .25s}
+.burger.open b:nth-child(1){transform:translateY(.5rem) rotate(45deg)}.burger.open b:nth-child(2){opacity:0}.burger.open b:nth-child(3){transform:translateY(-.5rem) rotate(-45deg)}
+#mm{position:fixed;inset:0;z-index:55;background:var(--background);display:flex;flex-direction:column;justify-content:center;padding-inline:var(--gutter);opacity:0;pointer-events:none;transition:opacity .45s ease-out}
+#mm.open{opacity:1;pointer-events:auto}
+#mm a{display:block;font-family:var(--font-display);font-size:3.25rem;text-transform:uppercase;line-height:1.1;letter-spacing:-.01em;opacity:0;transform:translateY(48px);transition:transform .42s ease-out,opacity .42s ease-out}
+#mm.open a{opacity:1;transform:none}
+#mm a.wa{color:var(--accent)}
+/* hero */
+.hero{position:relative;display:flex;flex-direction:column;min-height:100svh;overflow:hidden}
+.hero .top{position:relative;z-index:30;display:flex;flex-direction:column;gap:2rem;padding:7rem var(--gutter) 0}
+@media (min-width:640px){.hero .top{flex-direction:row;align-items:flex-start;justify-content:space-between;padding-top:8rem}}
+.roles{font-size:1.75rem;line-height:1.05}
+@media (min-width:640px){.roles{font-size:3.25rem}}
+.roles .ln:nth-child(3){color:var(--accent)}
+.hero .desc{max-width:26rem;font-size:1.0625rem;color:var(--muted)}
+@media (min-width:640px){.hero .desc{text-align:right}}
+.hero .desc b{color:var(--foreground);font-weight:500}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+@media (min-width:640px){.hero .ctas{justify-content:flex-end}}
+.btn{display:inline-flex;align-items:center;gap:.6rem;height:3.25rem;padding:0 1.6rem;border-radius:9999px;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;transition:background .3s,color .3s,transform .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn-a{background:var(--accent);color:#08080a}.btn-a:hover{background:var(--foreground)}
+.btn-l{border:1px solid var(--line-strong)}.btn-l:hover{background:var(--foreground);color:#08080a}
+.btn svg{width:1.15rem;height:1.15rem}
+.hero .portrait{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:62vh;aspect-ratio:9/16;z-index:20;pointer-events:none}
+@media (min-width:640px){.hero .portrait{height:78vh}}
+.hero .portrait .lq{position:absolute;inset:0;border-radius:1.25rem 1.25rem 0 0;pointer-events:auto}
+.hero .base{position:absolute;inset-inline:0;bottom:0;z-index:20;height:26vh;background:linear-gradient(to bottom,transparent,#08080a);pointer-events:none}
+.hero h1{position:absolute;inset-inline:0;bottom:0;transform:translateY(6%);z-index:10;display:flex;flex-direction:column;align-items:center;font-family:var(--font-display);text-transform:uppercase;line-height:.78;letter-spacing:-.01em;color:var(--accent);font-size:8.6rem}
+@media (max-width:639px){.hero{min-height:max(100svh,60rem)}.hero .portrait{height:25rem}.cue{display:none!important}.hero .ctas .btn{height:2.9rem;padding:0 1.2rem;font-size:.78rem}.hero h1{font-size:7.4rem}}
+@media (min-width:640px){.hero h1{font-size:22rem}}
+.hero h1 .row{display:block;white-space:nowrap;overflow:hidden;padding-top:.06em}
+.hero h1 .ch{display:inline-block;transform:translateY(100%);opacity:0;transition:transform .9s var(--expo),opacity .9s var(--expo)}
+.hero h1 .ch.on{transform:none;opacity:1}
+.cue{position:absolute;bottom:2rem;left:var(--gutter);z-index:30;display:flex;align-items:center;gap:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);opacity:0;transition:opacity .8s}
+.cue:before{content:"";width:2.5rem;height:1px;background:var(--accent)}
+.cue.on{opacity:1}
+.hd{opacity:0;transform:translateY(16px);transition:opacity .52s var(--expo),transform .52s var(--expo)}
+.hd.on{opacity:1;transform:none}
+/* liquid image */
+.lq{position:relative;overflow:hidden;background:var(--surface);border-radius:.125rem}
+.lq.bare{background:transparent}
+.lq>img,.lq>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lq .veil{position:absolute;inset:0;background:var(--background);mix-blend-mode:color;opacity:.88;transition:opacity .38s ease-out;pointer-events:none}
+.lq .glow{position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,color-mix(in srgb,var(--accent) 35%,transparent) 50%,transparent 70%);opacity:0;transition:opacity .34s ease-out;pointer-events:none}
+.lq .vig{position:absolute;inset:0;background:radial-gradient(120% 120% at 50% 120%,color-mix(in srgb,#08080a 70%,transparent),transparent 60%);pointer-events:none}
+.group:hover .lq .veil,.lq:hover .veil{opacity:0}.group:hover .lq .glow,.lq:hover .glow{opacity:1}
+@media (max-width:768px){.lq .veil{opacity:.25}}
+/* marquee */
+.marq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2rem 0}
+.marq .tr{display:flex;width:max-content;flex-wrap:nowrap;animation:marquee 26s linear infinite}
+.marq .it{display:flex;align-items:center;font-family:var(--font-display);font-size:3.25rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap}
+.marq .it:after{content:"";margin-inline:2rem;width:.625rem;height:.625rem;border-radius:9999px;background:var(--accent)}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* story */
+.grid12{display:grid;grid-template-columns:1fr;gap:3rem}
+@media (min-width:1024px){.grid12{grid-template-columns:repeat(12,1fr);gap:var(--gutter)}.c6{grid-column:span 6}.c5{grid-column:span 5}.c7{grid-column:span 7}}
+.h2s{margin-top:1.5rem;font-size:3.25rem;line-height:.95}
+@media (min-width:640px){.h2s{font-size:5rem}}
+.h2s em{font-style:normal;color:var(--accent)}
+.lead{margin-top:2rem;max-width:46ch;font-size:1.375rem;line-height:1.45;color:var(--muted)}
+.pr li{display:grid;grid-template-columns:auto 1fr;column-gap:1.5rem;border-top:1px solid var(--line);padding:2rem 0}
+.pr li:last-child{border-bottom:1px solid var(--line)}
+.pr .n{font-size:1.75rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent);line-height:1.15}
+.pr h3{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.pr p{margin-top:.75rem;max-width:44ch;color:var(--muted)}
+/* agenda */
+.shead{display:flex;flex-direction:column;gap:1.5rem}
+@media (min-width:640px){.shead{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.slabel{font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.ag{margin-top:4rem;border-top:1px solid var(--line)}
+.ag .mo{font-family:var(--font-display);text-transform:uppercase;font-size:1.75rem;color:var(--muted);padding:2rem 0 .5rem;letter-spacing:.02em}
+.ag .mo b{color:var(--accent);font-weight:400}
+.row-c{display:grid;grid-template-columns:5.2rem 1fr;gap:.25rem 1.25rem;align-items:center;border-bottom:1px solid var(--line);padding:1.5rem 0;transition:background .3s}
+@media (min-width:768px){.row-c{grid-template-columns:9rem 1fr 10rem 8rem 12rem;padding:1.75rem 0}}
+.row-c .d{font-family:var(--font-display);font-size:3rem;line-height:.9;transition:color .34s ease-out}
+.row-c .d small{display:block;font-family:var(--font-sans);font-size:.75rem;letter-spacing:.22em;color:var(--muted);margin-top:.35rem}
+.row-c h3{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+@media (min-width:768px){.row-c h3{font-size:1.75rem}}
+.row-c .t,.row-c .p{font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.row-c .p{color:var(--foreground);font-weight:600;letter-spacing:.08em;font-size:1rem}
+.row-c .meta{grid-column:2;display:flex;gap:1.25rem;align-items:baseline;flex-wrap:wrap}
+@media (min-width:768px){.row-c .meta{display:contents}}
+.row-c .go{display:inline-flex;align-items:center;justify-content:flex-end;gap:.5rem;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);transition:transform .34s ease-out}
+.row-c:hover .d{color:var(--accent)}.row-c:hover .go{transform:translateX(14px)}
+.ag-foot{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin-top:2rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.ag-foot span:before{content:"";display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);margin-right:.6rem;vertical-align:middle}
+/* cards (ventures) */
+.cards{margin-top:4rem;display:grid;grid-template-columns:1fr;column-gap:var(--gutter);row-gap:4rem}
+@media (min-width:768px){.cards{grid-template-columns:1fr 1fr}.cards li:nth-child(2n){margin-top:6rem}}
+.cards .lq{aspect-ratio:16/11;width:100%}
+.cards .meta{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1.25rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+.cards h3{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15;transition:color .34s ease-out}
+.cards .group:hover h3{color:var(--accent)}
+.cards p{margin-top:.5rem;max-width:42ch;color:var(--muted)}
+.cards .r{flex:none;text-align:right;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.cards .r b{display:block;margin-top:.5rem;font-weight:500;color:var(--accent)}
+.cards .cat{margin-top:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+/* reels */
+.reels{margin-top:4rem;display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--gutter)*-1);padding:0 var(--gutter) 1rem;scrollbar-width:none}
+.reels::-webkit-scrollbar{display:none}
+.reel{position:relative;flex:0 0 17rem;aspect-ratio:9/16;border-radius:.25rem;overflow:hidden;background:var(--surface);scroll-snap-align:start;cursor:pointer}
+@media (max-width:640px){.reel{flex-basis:15rem}}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.35),transparent 30%,transparent 55%,rgba(8,8,10,.9));pointer-events:none}
+.reel .cap{position:absolute;left:1.1rem;right:1.1rem;bottom:1.1rem;z-index:2}
+.reel .cap b{display:block;font-family:var(--font-display);font-weight:400;text-transform:uppercase;font-size:1.75rem;line-height:1}
+.reel .cap small{display:block;margin-top:.4rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.reel .snd{position:absolute;top:.9rem;right:.9rem;z-index:2;width:2.25rem;height:2.25rem;border-radius:50%;border:1px solid var(--line-strong);background:rgba(8,8,10,.45);display:grid;place-items:center;font-size:.7rem;letter-spacing:.1em}
+.reel.sound .snd{background:var(--accent);color:#08080a;border-color:var(--accent)}
+.rnav{display:flex;gap:.6rem}
+.rnav button{width:3rem;height:3rem;border-radius:50%;border:1px solid var(--line-strong);transition:background .3s,color .3s}
+.rnav button:hover{background:var(--accent);color:#08080a;border-color:var(--accent)}
+/* impact */
+.stats{margin-top:4rem;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+@media (min-width:640px){.stats{grid-template-columns:1fr 1fr}.stats>div:nth-child(2n){border-left:1px solid var(--line);padding-left:2rem}}
+@media (min-width:1024px){.stats{grid-template-columns:repeat(4,1fr)}.stats>div{padding:3rem 0}.stats>div:nth-child(2n){border-left:0;padding-left:0}.stats>div:not(:first-child){border-left:1px solid var(--line);padding-left:2rem}}
+.stats>div{display:flex;flex-direction:column;gap:1rem;border-bottom:1px solid var(--line);padding:2.5rem 0}
+.stats dd{font-family:var(--font-display);font-size:7.5rem;line-height:1;letter-spacing:-.01em;transition:color .34s ease-out}
+.stats>div:hover dd{color:var(--accent)}
+.stats dt{max-width:20ch;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+/* turmas */
+.wall{margin-top:4rem;columns:2;column-gap:var(--gutter)}
+@media (min-width:1024px){.wall{columns:4}}
+.wall .lq{position:relative;break-inside:avoid;margin-bottom:var(--gutter)}
+.wall .lq img{position:relative;height:auto}
+/* voices */
+.vsel button{width:100%;display:flex;align-items:baseline;gap:1.25rem;border-top:1px solid var(--line);padding:1.75rem 0;text-align:left}
+.vsel li:last-child button{border-bottom:1px solid var(--line)}
+.vsel .i{font-size:.8125rem;font-variant-numeric:tabular-nums;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.vsel .nm{display:block;font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15;color:var(--muted);transition:color .3s}
+.vsel .rl{display:block;margin-top:.25rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.vsel .bar{margin-left:auto;align-self:center;height:1px;width:0;background:var(--accent);transition:width .4s var(--expo)}
+.vsel button.on .i{color:var(--accent)}.vsel button.on .nm{color:var(--foreground)}.vsel button.on .bar{width:2.5rem}
+.vpanel{display:grid;grid-template-columns:1fr;gap:2rem}
+@media (min-width:640px){.vpanel{grid-template-columns:1fr auto;align-items:start}}
+.vpanel blockquote{order:2}
+@media (min-width:640px){.vpanel blockquote{order:1}.vpanel .lq{order:2;width:16rem}}
+.vpanel .lq{order:1;aspect-ratio:4/5;width:100%}
+.vq{max-width:30ch;font-size:1.75rem;font-weight:500;line-height:1.3;letter-spacing:-.01em}
+.vq .w{display:inline-block;opacity:0;transform:translateY(18px)}
+.vq .w.on{opacity:1;transform:none;transition:opacity .52s cubic-bezier(.165,.84,.44,1),transform .52s cubic-bezier(.165,.84,.44,1)}
+.vpanel footer{margin-top:2rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+/* faq */
+.faq details{border-top:1px solid var(--line);padding:1.75rem 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1.5rem;font-size:1.5rem;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-family:var(--font-display);color:var(--accent);font-size:2rem;line-height:.8;transition:transform .3s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{margin-top:.9rem;max-width:56ch;color:var(--muted)}
+/* contact */
+#contato{padding-top:var(--section);padding-inline:var(--gutter)}
+.big{margin-top:1.5rem;max-width:18ch;font-size:5rem;line-height:.95}
+@media (min-width:640px){.big{font-size:7.5rem}}
+.mail{margin-top:3rem;display:inline-flex;align-items:baseline;gap:.75rem;font-size:1.75rem;font-weight:600;letter-spacing:-.01em;transition:transform .34s ease-out,color .34s ease-out}
+@media (min-width:640px){.mail{font-size:5rem;gap:1rem}}
+.mail i{font-style:normal;color:var(--accent)}
+.mail:hover{transform:translateX(14px);color:var(--accent)}
+.loc{margin-top:4rem;display:grid;grid-template-columns:1fr;gap:var(--gutter)}
+@media (min-width:768px){.loc{grid-template-columns:1fr 1fr}}
+.loc .lq{aspect-ratio:16/10}
+.loc .kv div{border-top:1px solid var(--line);padding:1.5rem 0}
+.loc .kv small{display:block;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--accent);margin-bottom:.5rem}
+.loc .kv p{font-size:1.375rem;line-height:1.35}
+.fbar{margin-top:var(--section);border-top:1px solid var(--line);padding:3rem 0 calc(7rem + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr;gap:2.5rem}
+@media (min-width:1024px){.fbar{grid-template-columns:repeat(12,1fr);padding-bottom:3rem}.fbar .a{grid-column:span 6}.fbar .b{grid-column:span 3}.fbar .c{grid-column:span 3;text-align:right}}
+.fbar .sig{font-family:var(--font-display);font-size:3.25rem;text-transform:uppercase;line-height:1;letter-spacing:-.01em}
+.fbar .tag{margin-top:1rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.fbar ul a{position:relative;display:inline-flex;align-items:center;color:var(--muted);transition:color .3s;line-height:2}
+.fbar ul a:before{content:"";height:1px;width:0;background:var(--accent);margin-right:0;transition:width .35s var(--expo),margin .35s}
+.fbar ul a:hover{color:var(--foreground)}.fbar ul a:hover:before{width:1.5rem;margin-right:.6rem}
+.fbar .c p{font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);line-height:1.9}
+.fbar .c a{color:var(--foreground)}
+.fwa{position:fixed;right:var(--gutter);bottom:calc(1.25rem + env(safe-area-inset-bottom));z-index:45;display:flex;align-items:center;gap:.6rem;height:3.5rem;padding:0 1.4rem 0 1.1rem;border-radius:9999px;background:var(--accent);color:#08080a;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;box-shadow:0 1rem 2.5rem -1rem rgba(255,90,31,.7);transform:translateY(calc(100% + 3rem));transition:transform .5s var(--expo)}
+.fwa.on{transform:none}.fwa svg{width:1.35rem;height:1.35rem}
+@media (min-width:640px){.fwa{height:3.25rem}}
+@media (prefers-reduced-motion:reduce){#pre{display:none}.marq .tr{animation:none}.ln>span,.fu,.hd,.hero h1 .ch,.vq .w,.cue{transition:none!important;opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.43 9.44-9.43a9.4 9.4 0 0 1 9.43 9.44c0 5.2-4.23 9.43-9.45 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.79.58.69 5.67.69 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.4 11.4 0 0 0 5.42 1.38h.01c6.26 0 11.36-5.09 11.36-11.36 0-3.03-1.18-5.89-3.33-8.03"/></symbol>
+<filter id="lqf" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1"/></filter>
+</svg>
+
+<div id="pre" aria-hidden="true"><span class="lbl">RY Cursos Livres</span><span class="cnt"><span id="pc">0</span><i>%</i></span></div>
+
+<header id="hd"><nav>
+  <a class="brand" href="#top"><span class="mono"><img src="../img/logo.jpg" alt="RY"></span><span>RY Cursos Livres</span></a>
+  <ul class="links"><li><a href="#metodo">Método</a></li><li><a href="#agenda">Agenda</a></li><li><a href="#pratica">Na prática</a></li><li><a href="#videos">Vídeos</a></li><li><a href="#turmas">Turmas</a></li><li><a href="#contato">Contato</a></li></ul>
+  <a class="navcta wa" data-c="" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Inscrições</a>
+  <button class="burger" id="bg" aria-label="Menu"><b></b><b></b><b></b></button>
+</nav></header>
+<div id="mm"><a href="#metodo">Método</a><a href="#agenda">Agenda</a><a href="#pratica">Na prática</a><a href="#videos">Vídeos</a><a href="#turmas">Turmas</a><a href="#contato">Contato</a><a class="wa" data-c="" href="#" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+
+<main>
+<section class="hero" id="top">
+  <div class="top">
+    <h2 class="roles disp" id="roles"><span class="ln"><span>Aprenda.</span></span><span class="ln"><span>Pratique.</span></span><span class="ln"><span>Evolua.</span></span></h2>
+    <div class="hd" id="hdesc">
+      <p class="desc">Cursos livres teórico-práticos para a área da saúde. <b>Material real, turmas de 4 horas e certificado</b>, no Shopping Nova América, RJ.</p>
+      <div class="ctas"><a class="btn btn-a" href="#agenda">Ver agenda</a><a class="btn btn-l wa" data-c="" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar com o prof</a></div>
+    </div>
+  </div>
+  <div class="portrait"><figure class="lq bare" data-scale="30"><video autoplay muted loop playsinline preload="auto" poster="../img/hero.jpg"><source src="../midia/hero.mp4" type="video/mp4"></video></figure></div>
+  <div class="base"></div>
+  <h1 id="name" aria-label="Cursos Livres"><span class="row" data-l="Cursos"></span><span class="row" data-l="Livres"></span></h1>
+  <div class="cue" id="cue">Role para entrar</div>
+</section>
+
+<section class="marq" aria-label="Cursos"><div class="tr" id="mq"></div></section>
+
+<section class="sec" id="metodo">
+  <div class="grid12">
+    <div class="c6">
+      <div class="eyebrow">O método RY</div>
+      <h2 class="h2s disp rv" style="max-width:16ch"><span class="ln"><span>A prática leva</span></span><span class="ln"><span><em>à perfeição.</em></span></span></h2>
+      <p class="lead fu">Aqui você não fica parado. A RY acredita que a aprendizagem precisa ser prática: cada curso une a teoria ao treino com material real e situações da rotina hospitalar, para você chegar no plantão com confiança.</p>
+    </div>
+    <div class="c6" style="padding-top:.5rem">
+      <ul class="pr">
+        <li class="fu"><span class="n">01</span><div><h3>Material real</h3><p>No preparo de medicamentos, os alunos trabalham com medicamentos reais e prescrições que reproduzem a rotina hospitalar.</p></div></li>
+        <li class="fu"><span class="n">02</span><div><h3>Mão na massa</h3><p>Punção, coleta, injetáveis e sutura treinados na prática. Todos os materiais já estão inclusos no valor.</p></div></li>
+        <li class="fu"><span class="n">03</span><div><h3>Instrutores da área</h3><p>Suporte Básico de Vida e politrauma com instrutor bombeiro militar, incluindo o Stop the Bleed, de certificação internacional.</p></div></li>
+        <li class="fu"><span class="n">04</span><div><h3>Certificado na mão</h3><p>Turmas de 4 horas com vagas limitadas. Ao final, cada aluno recebe o certificado do curso.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="agenda">
+  <div class="shead">
+    <div><div class="eyebrow">Próximas turmas</div><h2 class="h2s disp rv" style="max-width:14ch"><span class="ln"><span>Escolha o curso.</span></span><span class="ln"><span><em>Garanta a vaga.</em></span></span></h2></div>
+    <span class="slabel">09 / Cursos · Dez–Jan</span>
+  </div>
+  <div class="ag">
+    <div class="mo fu">Dezembro <b>·</b> 2026</div>
+    <a class="row-c fu wa" data-c="Sinais vitais (06/12, 8h)" href="#" target="_blank" rel="noopener"><span class="d">06<small>DOM · DEZ</small></span><h3>Sinais vitais</h3><span class="meta"><span class="t">8h às 12h</span><span class="p">R$ 60</span><span class="go">Reservar ↗</span></span></a>
+    <a class="row-c fu wa" data-c="Coleta de hemocultura (13/12, 8h)" href="#" target="_blank" rel="noopener"><span class="d">13<small>DOM · DEZ</small></span><h3>Coleta de hemocultura</h3><span class="meta"><span class="t">8h às 12h</span><span class="p">R$ 60</span><span class="go">Reservar ↗</span></span></a>
+    <a class="row-c fu wa" data-c="Técnicas injetáveis (13/12, 13h)" href="#" target="_blank" rel="noopener"><span class="d">13<small>DOM · DEZ</small></span><h3>Técnicas injetáveis</h3><span class="meta"><span class="t">13h às 17h</span><span class="p">R$ 60</span><span class="go">Reservar ↗</span></span></a>
+    <div class="mo fu">Janeiro <b>·</b> 2027</div>
+    <a class="row-c fu wa" data-c="Vacinação (10/01, 8h)" href="#" target="_blank" rel="noopener"><span class="d">10<small>DOM · JAN</small></span><h3>Vacinação</h3><span class="meta"><span class="t">8h</span><span class="p">R$ 80</span><span class="go">Reservar ↗</span></span></a>
+    <a class="row-c fu wa" data-c="Testes rápidos (10/01, 13h)" href="#" target="_blank" rel="noopener"><span class="d">10<small>DOM · JAN</small></span><h3>Testes rápidos</h3><span class="meta"><span class="t">13h</span><span class="p">R$ 80</span><span class="go">Reservar ↗</span></span></a>
+    <a class="row-c fu wa" data-c="Noções de instrumentação cirúrgica (17/01, 8h)" href="#" target="_blank" rel="noopener"><span class="d">17<small>DOM · JAN</small></span><h3>Noções de instrumentação cirúrgica</h3><span class="meta"><span class="t">8h</span><span class="p">R$ 100</span><span class="go">Reservar ↗</span></span></a>
+    <a class="row-c fu wa" data-c="Técnica de sutura simples (17/01, 13h)" href="#" target="_blank" rel="noopener"><span class="d">17<small>DOM · JAN</small></span><h3>Técnica de sutura simples</h3><span class="meta"><span class="t">13h</span><span class="p">R$ 100</span><span class="go">Reservar ↗</span></span></a>
+    <a class="row-c fu wa" data-c="Coleta de sangue (24/01, 8h)" href="#" target="_blank" rel="noopener"><span class="d">24<small>DOM · JAN</small></span><h3>Coleta de sangue</h3><span class="meta"><span class="t">8h</span><span class="p">R$ 80</span><span class="go">Reservar ↗</span></span></a>
+    <a class="row-c fu wa" data-c="Interpretação do hemograma (24/01, 13h)" href="#" target="_blank" rel="noopener"><span class="d">24<small>DOM · JAN</small></span><h3>Interpretação do hemograma</h3><span class="meta"><span class="t">13h</span><span class="p">R$ 60</span><span class="go">Reservar ↗</span></span></a>
+  </div>
+  <div class="ag-foot fu"><span>Materiais inclusos</span><span>Vagas limitadas</span><span>Office 2000 · Shopping Nova América</span></div>
+</section>
+
+<section class="sec" id="pratica">
+  <div class="shead">
+    <div><div class="eyebrow">Na prática</div><h2 class="h2s disp rv" style="max-width:14ch"><span class="ln"><span>O que você</span></span><span class="ln"><span><em>vai treinar.</em></span></span></h2></div>
+    <span class="slabel">Fotos reais das aulas</span>
+  </div>
+  <ul class="cards">
+    <li class="fu"><article class="group"><figure class="lq" data-scale="28"><img loading="lazy" src="../img/puncao.jpg" alt="Prática de punção venosa"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure><div class="meta"><div><h3>Punção e coleta</h3><p>Punção venosa e coleta de sangue pelo sistema a vácuo, treinadas no braço, com acompanhamento de perto.</p></div><div class="r">4 horas<b>Material incluso</b></div></div><p class="cat">Coleta · Hemocultura · Punção</p></article></li>
+    <li class="fu"><article class="group"><figure class="lq" data-scale="28"><img loading="lazy" src="../img/frascos.jpg" alt="Materiais do curso de preparo de medicamentos"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure><div class="meta"><div><h3>Preparo de medicamentos</h3><p>Cálculo e preparo de medicação com medicamentos reais e prescrições da rotina hospitalar.</p></div><div class="r">4 horas<b>Prescrições reais</b></div></div><p class="cat">Cálculo · Diluição · Injetáveis</p></article></li>
+    <li class="fu"><article class="group"><figure class="lq" data-scale="28"><img loading="lazy" src="../img/instrumentacao.jpg" alt="Prática de instrumentação cirúrgica"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure><div class="meta"><div><h3>Instrumentação e sutura</h3><p>Paramentação, mesa cirúrgica e técnica de sutura simples para quem quer atuar no centro cirúrgico.</p></div><div class="r">Janeiro<b>R$ 100</b></div></div><p class="cat">Centro cirúrgico</p></article></li>
+    <li class="fu"><article class="group"><figure class="lq" data-scale="28"><img loading="lazy" src="../img/politrauma.jpg" alt="Simulação de atendimento ao politraumatizado"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure><div class="meta"><div><h3>Urgência e emergência</h3><p>SBV e abordagem ao politrauma com bombeiro militar, em cenários simulados.</p></div><div class="r">Simulação<b>Stop the Bleed</b></div></div><p class="cat">SBV · Politrauma</p></article></li>
+  </ul>
+</section>
+
+<section class="sec" id="videos">
+  <div class="shead">
+    <div><div class="eyebrow">Veja por dentro</div><h2 class="h2s disp rv"><span class="ln"><span>Assim é uma</span></span><span class="ln"><span><em>aula na RY.</em></span></span></h2></div>
+    <div class="rnav"><button id="rp" aria-label="Anterior">←</button><button id="rn" aria-label="Próximo">→</button></div>
+  </div>
+  <div class="reels" id="reels">
+    <div class="reel"><video muted loop playsinline preload="none" poster="../img/seringas.jpg" data-src="../midia/v1.mp4"></video><span class="snd">SOM</span><div class="cap"><b>Preparo de medicamentos</b><small>Turma de novembro</small></div></div>
+    <div class="reel"><video muted loop playsinline preload="none" poster="../img/pratica.jpg" data-src="../midia/v2.mp4"></video><span class="snd">SOM</span><div class="cap"><b>O exercício na prática</b><small>Preparo de medicação</small></div></div>
+    <div class="reel"><video muted loop playsinline preload="none" poster="../img/sbv.jpg" data-src="../midia/v3.mp4"></video><span class="snd">SOM</span><div class="cap"><b>Suporte Básico de Vida</b><small>Com bombeiro militar</small></div></div>
+    <div class="reel"><video muted loop playsinline preload="none" poster="../img/politrauma.jpg" data-src="../midia/v4.mp4"></video><span class="snd">SOM</span><div class="cap"><b>Politrauma · Stop the Bleed</b><small>Curso teórico-prático</small></div></div>
+    <div class="reel"><video muted loop playsinline preload="none" poster="../img/coleta2.jpg" data-src="../midia/v5.mp4"></video><span class="snd">SOM</span><div class="cap"><b>Coleta de sangue</b><small>Sistema a vácuo</small></div></div>
+    <div class="reel"><video muted loop playsinline preload="none" poster="../img/testes.jpg" data-src="../midia/v6.mp4"></video><span class="snd">SOM</span><div class="cap"><b>Testes rápidos</b><small>Mão na massa</small></div></div>
+  </div>
+</section>
+
+<section class="sec" id="numeros">
+  <div class="shead"><div><div class="eyebrow">Em números</div><h2 class="h2s disp rv"><span class="ln"><span>Simples assim.</span></span></h2></div></div>
+  <dl class="stats">
+    <div class="fu"><dd>4h</dd><dt>de prática em cada turma</dt></div>
+    <div class="fu"><dd>R$60</dd><dt>valor a partir de, por curso</dt></div>
+    <div class="fu"><dd>16+</dd><dt>temas de curso já realizados</dt></div>
+    <div class="fu"><dd>100%</dd><dt>dos materiais da prática inclusos</dt></div>
+  </dl>
+</section>
+
+<section class="sec" id="turmas">
+  <div class="shead">
+    <div><div class="eyebrow">Nossas turmas</div><h2 class="h2s disp rv" style="max-width:16ch"><span class="ln"><span>Cada foto,</span></span><span class="ln"><span><em>uma turma formada.</em></span></span></h2></div>
+    <span class="slabel">Certificado na mão</span>
+  </div>
+  <div class="wall">
+    <figure class="lq fu"><img loading="lazy" src="../img/t1.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/coleta.jpg" alt="Aluna em prática"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t2.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t6.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t3.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/sutura.jpg" alt="Prática de sutura"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t4.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t7.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/ampolas.jpg" alt="Ampolas"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t8.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t9.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+    <figure class="lq fu"><img loading="lazy" src="../img/t10.jpg" alt="Turma com certificados"><span class="veil"></span><span class="glow"></span></figure>
+  </div>
+</section>
+
+<section class="sec" id="vozes">
+  <div class="shead"><div><div class="eyebrow">Quem fez</div><h2 class="h2s disp rv"><span class="ln"><span>O que eles dizem.</span></span></h2></div></div>
+  <div class="grid12" style="margin-top:4rem">
+    <div class="c5"><ul class="vsel" id="vsel">
+      <li><button class="on" data-i="0"><span class="i">01</span><span><span class="nm">Professor maravilhoso</span><span class="rl">Aluna · Instagram</span></span><span class="bar"></span></button></li>
+      <li><button data-i="1"><span class="i">02</span><span><span class="nm">O melhor curso</span><span class="rl">Aluno · Instagram</span></span><span class="bar"></span></button></li>
+      <li><button data-i="2"><span class="i">03</span><span><span class="nm">Super indico</span><span class="rl">Aluna · Instagram</span></span><span class="bar"></span></button></li>
+      <li><button data-i="3"><span class="i">04</span><span><span class="nm">Cursos incríveis</span><span class="rl">Aluno · Instagram</span></span><span class="bar"></span></button></li>
+    </ul></div>
+    <div class="c7"><div class="vpanel">
+      <blockquote><p class="vq" id="vq"></p><footer id="vf"></footer></blockquote>
+      <figure class="lq fu" data-scale="22"><img id="vimg" src="../img/t5.jpg" alt="Turma da RY"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+    </div></div>
+  </div>
+</section>
+
+<section class="sec" id="duvidas" style="padding-top:0">
+  <div class="grid12">
+    <div class="c5"><div class="eyebrow">Dúvidas</div><h2 class="h2s disp rv"><span class="ln"><span>Perguntas</span></span><span class="ln"><span><em>frequentes.</em></span></span></h2></div>
+    <div class="c7 faq fu">
+      <details open><summary>Os materiais estão inclusos?</summary><p>Sim. Todos os materiais usados na prática já estão inclusos no valor do curso.</p></details>
+      <details><summary>Quanto tempo dura cada curso?</summary><p>Cada turma tem 4 horas, de manhã (a partir das 8h) ou à tarde (a partir das 13h). Dá para fazer dois cursos no mesmo dia.</p></details>
+      <details><summary>Recebo certificado?</summary><p>Sim. Ao final do curso cada aluno recebe o certificado.</p></details>
+      <details><summary>Quem pode fazer?</summary><p>Chame no WhatsApp e conte a sua formação. O professor explica se o curso é indicado para você.</p></details>
+      <details><summary>Como faço a inscrição?</summary><p>Toque em “Reservar” no curso da agenda. A mensagem vai pronta para o WhatsApp da RY e a equipe confirma sua vaga.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="eyebrow">Bora praticar</div>
+  <h2 class="big disp rv"><span class="ln"><span>E você, vai</span></span><span class="ln"><span>continuar <em style="font-style:normal;color:var(--accent)">parado?</em></span></span></h2>
+  <p class="lead fu">As vagas de dezembro e janeiro são limitadas. Chame o prof no WhatsApp e garanta a sua.</p>
+  <a class="mail wa" data-c="" href="#" target="_blank" rel="noopener">(21) 97021-2440 <i>↗</i></a>
+  <div class="loc">
+    <figure class="lq fu" data-scale="22"><img loading="lazy" src="../img/entrada.jpg" alt="Entrada do Shopping Nova América"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+    <div class="kv fu">
+      <div><small>Local</small><p>Office 2000 · Shopping Nova América<br>Rio de Janeiro – RJ</p></div>
+      <div><small>Turmas</small><p>4 horas · manhã a partir das 8h,<br>tarde a partir das 13h</p></div>
+      <div style="border-bottom:1px solid var(--line)"><small>Como chegar</small><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Office+2000+Shopping+Nova+Am%C3%A9rica+Rio+de+Janeiro" target="_blank" rel="noopener" style="border-bottom:1px solid var(--accent)">Abrir no Google Maps ↗</a></p></div>
+    </div>
+  </div>
+  <div class="fbar">
+    <div class="a"><p class="sig">RY Cursos Livres</p><p class="tag">Aprenda · Pratique · Evolua.</p></div>
+    <nav class="b" aria-label="Redes"><ul><li><a href="https://www.instagram.com/rycursoslivres/" target="_blank" rel="noopener">Instagram</a></li><li><a class="wa" data-c="" href="#" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#agenda">Agenda</a></li></ul></nav>
+    <div class="c"><p>© 2026 RY Cursos Livres.</p><p>Site por <a href="https://www.instagram.com/nexo.web.b/" target="_blank" rel="noopener">Nexo Web</a></p></div>
+  </div>
+</footer>
+</main>
+
+<a class="fwa wa" id="fwa" data-c="" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Inscrições</a>
+
+<script type="importmap">{"imports":{"lenis":"https://cdn.jsdelivr.net/npm/lenis@1.3.19/dist/lenis.mjs"}}</script>
+<script>
+// WhatsApp
+(function(){var N='5521970212440';document.querySelectorAll('.wa').forEach(function(a){var c=a.getAttribute('data-c');var t=c?'Olá, prof! Vim pelo site e quero reservar uma vaga no curso: '+c+'. Pode me passar mais informações?':'Olá, prof! Vim pelo site e gostaria de me inscrever em um curso. Pode me passar mais informações?';a.href='https://wa.me/'+N+'?text='+encodeURIComponent(t)})})();
+// grid adaptativo acima de 1920
+(function(){function g(){var w=innerWidth,r=((1920-w)/1920)*100*.6666,s=16-(16*r)/100;if(s>16)document.documentElement.style.fontSize=s+'px';else document.documentElement.style.removeProperty('font-size')}g();addEventListener('resize',g)})();
+</script>
+<script type="module">
+let lenis=null;
+try{const m=await import('lenis');lenis=new m.default({smoothWheel:true});window.lenis=lenis;const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}catch(e){}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// letras do nome
+$$('#name .row').forEach(r=>{r.innerHTML=[...r.dataset.l].map(c=>'<span class="ch">'+c+'</span>').join('')});
+// marquee
+const words=['Punção venosa','Coleta de sangue','Técnicas injetáveis','Preparo de medicamentos','Sutura simples','Instrumentação','Vacinação','Testes rápidos','Hemocultura','Suporte Básico de Vida'];
+$('#mq').innerHTML=[...words,...words].map(w=>'<span class="it">'+w+'</span>').join('');
+// preloader
+const pre=$('#pre'),pc=$('#pc');
+function heroIn(base){
+  $$('#name .row').forEach((r,li)=>[...r.children].forEach((c,i)=>setTimeout(()=>c.classList.add('on'),base+li*240+i*52)));
+  $$('#roles .ln').forEach((l,i)=>setTimeout(()=>l.classList.add('in-view'),base+200+i*80));
+  setTimeout(()=>$('#hdesc').classList.add('on'),base+400);
+  setTimeout(()=>$('#cue').classList.add('on'),base+900);
+}
+if(RM){pre.classList.add('done');heroIn(0)}else{
+  lenis&&lenis.stop();scrollTo(0,0);
+  const D=1600,t0=performance.now();
+  (function tick(t){const p=Math.min(1,(t-t0)/D);pc.textContent=Math.round(p*100);if(p<1)requestAnimationFrame(tick);else{pre.classList.add('fade');setTimeout(()=>{pre.classList.add('wipe');heroIn(250);setTimeout(()=>{pre.classList.add('done');lenis&&lenis.start()},650)},350)}})(t0);
+}
+// reveals ao rolar
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in-view');io.unobserve(el)}}),{threshold:0});
+$$('.rv').forEach(h=>{h.querySelectorAll('.ln>span').forEach((s,i)=>s.style.transitionDelay=(i*90)+'ms');io.observe(h)});
+const groups=[['.pr .fu',90],['.cards .fu',120],['.stats .fu',110],['.ag .fu',40],['.wall .fu',60]];
+groups.forEach(([s,st])=>$$(s).forEach((el,i)=>{el.style.transitionDelay=(s==='.cards .fu'?(i%2)*120:(s==='.wall .fu'?(i%4)*st:Math.min(i,8)*st))+'ms'}));
+$$('.fu').forEach(el=>io.observe(el));
+// header
+const hd=$('#hd'),fwa=$('#fwa');
+function onS(){const y=scrollY;hd.classList.toggle('solid',y>40);fwa.classList.toggle('on',y>innerHeight*.8)}
+addEventListener('scroll',onS,{passive:true});onS();
+// âncoras suaves
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const t=id.length>1&&document.querySelector(id);if(!t)return;e.preventDefault();closeM();lenis?lenis.scrollTo(t,{offset:-10}):t.scrollIntoView({behavior:'smooth'})}));
+// menu mobile
+const bg=$('#bg'),mm=$('#mm');function closeM(){bg.classList.remove('open');mm.classList.remove('open')}
+bg.addEventListener('click',()=>{const o=!mm.classList.contains('open');bg.classList.toggle('open',o);mm.classList.toggle('open',o);[...mm.children].forEach((a,i)=>a.style.transitionDelay=o?(120+i*60)+'ms':'0ms')});
+$$('#mm a').forEach(a=>a.addEventListener('click',closeM));
+// liquid (mola tension 140 / friction 13)
+const fine=matchMedia('(hover:hover) and (min-width:769px)').matches;
+const svgNS='http://www.w3.org/2000/svg',defs=document.querySelector('svg[aria-hidden]');
+$$('.lq').forEach((f,k)=>{
+  const id='lq'+k,base=document.getElementById('lqf').cloneNode(true);base.id=id;defs.appendChild(base);
+  const turb=base.querySelector('feTurbulence'),disp=base.querySelector('feDisplacementMap');
+  if(!fine)return;
+  const media=f.querySelector('img,video');if(media)media.style.filter='url(#'+id+')';
+  const max=+(f.dataset.scale||24);let x=0,v=0,target=0,run=false;
+  function step(){const a=-140*(x-target)-13*v;v+=a/60;x+=v/60;disp.setAttribute('scale',(1+x*(max-1)).toFixed(2));turb.setAttribute('baseFrequency',(0.009+x*0.013).toFixed(4));if(Math.abs(v)>.001||Math.abs(x-target)>.001)requestAnimationFrame(step);else{run=false;x=target}}
+  function go(t){target=t;if(!run){run=true;requestAnimationFrame(step)}}
+  const host=f.closest('.group')||f;host.addEventListener('mouseenter',()=>go(1));host.addEventListener('mouseleave',()=>go(0));
+});
+// vídeos
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{threshold:.5});
+$$('.reel').forEach(r=>{const v=r.querySelector('video');vio.observe(v);r.addEventListener('click',()=>{const on=!r.classList.contains('sound');$$('.reel').forEach(o=>{o.classList.remove('sound');o.querySelector('video').muted=true});if(on){r.classList.add('sound');if(!v.src)v.src=v.dataset.src;v.muted=false;v.play()}})});
+const rl=$('#reels');$('#rn').onclick=()=>rl.scrollBy({left:rl.clientWidth*.8,behavior:'smooth'});$('#rp').onclick=()=>rl.scrollBy({left:-rl.clientWidth*.8,behavior:'smooth'});
+// vozes
+const V=[
+ {q:'Professor maravilhoso. Ansiosa pelos próximos cursos. Obrigada por passar seu conhecimento pra gente.',f:'Aluna — comentário no Instagram',img:'../img/t5.jpg'},
+ {q:'O melhor curso.',f:'Aluno — comentário no Instagram',img:'../img/t1.jpg'},
+ {q:'Super indico. Amei a RY!',f:'Aluna — comentário no Instagram',img:'../img/t2.jpg'},
+ {q:'Cursos incríveis como sempre.',f:'Aluno — comentário no Instagram',img:'../img/t6.jpg'}];
+const vq=$('#vq'),vf=$('#vf'),vimg=$('#vimg');
+function showV(i){const d=V[i];vq.innerHTML=('“'+d.q+'”').split(' ').map(w=>'<span class="w">'+w+'</span>').join(' ');vf.textContent=d.f;vimg.src=d.img;
+  [...vq.children].forEach((w,j)=>setTimeout(()=>w.classList.add('on'),30+j*22))}
+showV(0);
+$$('#vsel button').forEach(b=>{const act=()=>{if(b.classList.contains('on'))return;$$('#vsel button').forEach(o=>o.classList.remove('on'));b.classList.add('on');showV(+b.dataset.i)};b.addEventListener('mouseenter',()=>fine&&act());b.addEventListener('focus',act);b.addEventListener('click',act)});
+</script>
+</body>
+</html>
