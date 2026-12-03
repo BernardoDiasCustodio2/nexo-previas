@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Valéria Carvalho Imóveis · Corretora em Teresópolis, RJ</title>
+<meta name="description" content="Valéria Carvalho, corretora de imóveis em Teresópolis (RJ), com nota 5,0 no Google: ajuda para conquistar o primeiro imóvel, com ética e acompanhamento até a entrega das chaves. Fale pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#22372e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;75..125,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#22372e;--navy2:#2d4a3e;--sand:#efe9df;--paper:#faf8f3;--brass:#d9a07a;--ink:#121826;--muted:#6b7280;--line:rgba(20,33,61,.12);--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1280px,100% - 36px);margin-inline:auto}
+@media(min-width:900px){.wrap{width:min(1280px,100% - 80px)}}
+.dsp{font-family:'Archivo',sans-serif;font-weight:800;font-stretch:112%;text-transform:uppercase;letter-spacing:-.03em;line-height:.9}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .35s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.b-brass{background:var(--brass);color:var(--navy)}
+.b-navy{background:var(--navy);color:#fff}
+.b-line{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.b-out{border:1.5px solid var(--navy);color:var(--navy)}
+.wa{width:18px;height:18px;flex:none}
+
+#ld{position:fixed;inset:0;z-index:100;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:transform .9s cubic-bezier(.76,0,.24,1)}
+#ld.up{transform:translateY(-100%)}
+#ld b{font-family:'Archivo';font-weight:800;font-stretch:115%;font-size:clamp(28px,6vw,52px);letter-spacing:-.02em}
+#ld .bar{width:min(240px,60vw);height:3px;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden}
+#ld .bar i{display:block;height:100%;width:0;background:var(--brass)}
+
+header{position:fixed;inset:0 0 auto;z-index:50;padding:16px 0;color:#fff;transition:all .4s}
+header.solid{background:rgba(251,249,245,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--navy);padding:10px 0;box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Archivo';font-weight:800;font-stretch:115%;font-size:18px;letter-spacing:-.01em}
+.logo .mk{width:34px;height:34px;border-radius:9px;background:var(--brass);color:var(--navy);display:grid;place-items:center;font-size:15px}
+.logo small{display:block;font-family:'Inter';font-weight:500;font-size:10px;letter-spacing:.22em;opacity:.7}
+header nav{display:none;gap:28px;font-size:14px;font-weight:500}
+@media(min-width:980px){header nav{display:flex}}
+header .btn{height:42px;font-size:14px;padding:0 16px}
+header:not(.solid) .btn{background:#fff;color:var(--navy)}
+header.solid .btn{background:var(--navy);color:#fff}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--navy);overflow:hidden}
+.hero .bg{position:absolute;inset:-8% 0 0;background:url(https://images.unsplash.com/photo-1722487631997-cf1e0f92c2c4?w=1800&q=78&auto=format&fit=crop) center/cover;transform:scale(1.12);transition:transform 2s cubic-bezier(.16,1,.3,1)}
+.ready .hero .bg{transform:scale(1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,33,61,.6),rgba(20,33,61,.25) 35%,rgba(20,33,61,.93) 88%)}
+.hero .in{position:relative;z-index:2;width:100%;padding:130px 0 40px}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#f2c6a8}
+.kick:before{content:"";width:26px;height:1.5px;background:currentColor}
+.hero h1{margin-top:16px;font-size:clamp(44px,9vw,128px)}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;margin-right:.16em;padding-bottom:.04em}
+.hero h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.ready .hero h1 .w>span{transform:none}
+.hero h1 .br{color:var(--brass)}
+.hgrid{display:grid;gap:24px;margin-top:22px;align-items:end}
+@media(min-width:980px){.hgrid{grid-template-columns:1fr auto}}
+.hero p{max-width:470px;font-size:17px;line-height:1.55;color:rgba(255,255,255,.86)}
+.rate{display:flex;align-items:center;gap:10px;font-size:14px;margin-top:16px;color:rgba(255,255,255,.85)}
+.rate b{color:#fff}
+.stars{color:#f3c76b;letter-spacing:1.5px}
+.intent{display:grid;gap:10px;grid-template-columns:1fr;margin-top:30px}
+@media(min-width:700px){.intent{grid-template-columns:repeat(3,1fr)}}
+.intent a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:16px;padding:18px 20px;transition:background .3s,transform .4s cubic-bezier(.34,1.56,.64,1)}
+.intent a:hover{background:rgba(255,255,255,.16);transform:translateY(-3px)}
+.intent b{font-family:'Archivo';font-weight:800;font-stretch:110%;font-size:20px;text-transform:uppercase;letter-spacing:-.01em}
+.intent span{display:block;font-size:13px;opacity:.75;margin-top:3px}
+.intent i{font-style:normal;width:38px;height:38px;border-radius:50%;background:var(--brass);color:var(--navy);display:grid;place-items:center;flex:none;font-weight:700}
+
+.fu{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1)}
+.fu.in{opacity:1;transform:none}
+
+.sec{padding:clamp(80px,10vw,140px) 0}
+.h2{font-size:clamp(36px,6vw,88px)}
+@media(max-width:600px){.h2{font-stretch:100%;font-size:clamp(32px,9.4vw,44px)}}
+.h2 .br{color:var(--brass)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:clamp(30px,5vw,56px)}
+.head p{max-width:400px;color:var(--muted);line-height:1.6}
+
+.props{display:grid;gap:16px}
+@media(min-width:760px){.props{grid-template-columns:repeat(3,1fr)}}
+.prop{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .5s cubic-bezier(.34,1.56,.64,1),box-shadow .5s}
+@media(hover:hover){.prop:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(34,55,46,.4)}}
+.prop .im{position:relative;aspect-ratio:4/3;overflow:hidden}
+.prop .im img{width:100%;height:100%;object-fit:cover}
+.prop .tag{position:absolute;top:12px;left:12px;background:var(--navy);color:#fff;font-size:12px;font-weight:600;border-radius:999px;padding:6px 12px}
+.prop .ill{position:absolute;bottom:10px;right:10px;background:rgba(255,255,255,.88);color:var(--navy);font-size:11px;border-radius:999px;padding:4px 10px}
+.prop .tx{padding:18px 20px 22px}
+.prop h3{font-family:'Archivo';font-weight:800;font-stretch:105%;font-size:22px;letter-spacing:-.01em;line-height:1.1}
+.prop p{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.5}
+.prop .go{display:inline-flex;margin-top:14px;font-weight:600;font-size:14px;color:var(--navy);gap:6px}
+.note{margin-top:16px;font-size:13px;color:var(--muted)}
+
+.own{background:var(--navy);color:#fff;border-radius:clamp(24px,3vw,40px);padding:clamp(34px,6vw,80px);display:grid;gap:34px;overflow:hidden;position:relative}
+@media(min-width:960px){.own{grid-template-columns:1.1fr 1fr;align-items:center}}
+.own p.l{color:rgba(255,255,255,.75);line-height:1.65;margin:18px 0 26px;max-width:520px}
+.steps{display:grid;gap:10px}
+.step{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px}
+.step b{font-family:'Archivo';font-weight:800;font-stretch:120%;font-size:26px;color:var(--brass);min-width:32px;line-height:1}
+.step h4{font-size:16px;margin-bottom:4px}
+.step p{font-size:14px;color:rgba(255,255,255,.7);line-height:1.5}
+
+.list{border-top:1.5px solid var(--navy)}
+.li{display:grid;grid-template-columns:48px 1fr 44px;gap:14px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);transition:padding .5s cubic-bezier(.16,1,.3,1),background .4s}
+@media(min-width:900px){.li{grid-template-columns:90px 1fr 1fr 56px;padding:30px 0;gap:28px}}
+@media(hover:hover){.li:hover{padding-left:16px;padding-right:16px;background:var(--sand)}.li:hover .ar{background:var(--navy);color:#fff;transform:rotate(-45deg)}}
+.li .n{font-weight:600;color:var(--brass);font-size:14px}
+.li .t{font-family:'Archivo';font-weight:800;font-stretch:108%;font-size:clamp(21px,2.4vw,32px);letter-spacing:-.02em;line-height:1.05}
+.li .d{grid-column:2/4;color:var(--muted);font-size:15px;line-height:1.5}
+@media(min-width:900px){.li .d{grid-column:auto}}
+.li .ar{grid-row:1;grid-column:3;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--navy);display:grid;place-items:center;transition:all .45s cubic-bezier(.34,1.56,.64,1)}
+@media(min-width:900px){.li .ar{grid-column:4;width:54px;height:54px}}
+
+.revs{display:grid;gap:14px}
+@media(min-width:900px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rv{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:220px}
+.rv:nth-child(2){background:var(--sand)}
+.rv q{font-size:19px;line-height:1.45;quotes:none;font-weight:500}
+.rv small{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+.score{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+.score .n{font-family:'Archivo';font-weight:800;font-stretch:120%;font-size:clamp(70px,10vw,140px);line-height:.85;color:var(--navy)}
+
+.visit{display:grid;border-radius:clamp(22px,3vw,36px);overflow:hidden;background:var(--sand)}
+@media(min-width:900px){.visit{grid-template-columns:1.1fr 1fr}}
+.visit .tx{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:22px}
+.kv small{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:6px}
+.kv p{font-size:17px;line-height:1.5}
+.visit .im{min-height:280px;background:url(https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=75&auto=format&fit=crop) center/cover}
+.visit .btns{display:flex;flex-wrap:wrap;gap:10px}
+
+footer{background:var(--navy);color:#fff;padding:clamp(70px,9vw,120px) 0 170px}
+@media(min-width:900px){footer{padding-bottom:44px}}
+footer .h2 .br{color:var(--brass)}
+footer .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.fc{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:clamp(50px,7vw,90px);padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+@media(min-width:900px){.fc{grid-template-columns:repeat(4,1fr)}}
+.fc small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:10px}
+.fc a,.fc span{display:block;padding:3px 0;color:rgba(255,255,255,.85)}
+.credit{font-size:12px;color:rgba(255,255,255,.4);margin-top:36px}
+.credit a{text-decoration:underline}
+
+.fwa{position:fixed;z-index:45;left:14px;right:14px;bottom:calc(66px + env(safe-area-inset-bottom));height:56px;border-radius:999px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:16px;box-shadow:0 14px 34px -12px rgba(0,0,0,.5);transform:translateY(200%);transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.fwa.on{transform:none}
+.fwa .d{width:30px;height:30px;border-radius:50%;background:#25D366;display:grid;place-items:center}
+@media(min-width:900px){.fwa{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.fu,.hero h1 .w>span{opacity:1;transform:none}}
+</style>
+</head>
+<body class="lock">
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.2-.15.32-.29.49l-.44.51c-.15.15-.3.31-.13.6.17.3.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.45.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.13.07.71-.17 1.4Z"/></symbol></svg>
+<div id="ld" aria-hidden="true"><b>VALÉRIA CARVALHO</b><span class="bar"><i id="lb"></i></span></div>
+
+<header id="hd"><div class="wrap">
+  <a href="#top" class="logo"><span class="mk">VC</span><span>Valéria Carvalho<small>IMÓVEIS · TERESÓPOLIS</small></span></a>
+  <nav><a href="#imoveis">Imóveis</a><a href="#proprietarios">Primeiro imóvel</a><a href="#servicos">Como ajudo</a><a href="#avaliacoes">Clientes</a></nav>
+  <a class="btn" data-wa="geral" href="#" target="_blank" rel="noopener"><svg class="wa"><use href="#wa"/></svg>Falar agora</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="bg" id="hbg"></div>
+  <div class="in"><div class="wrap">
+    <span class="kick fu">Corretora de imóveis · Teresópolis, RJ</span>
+    <h1 class="dsp"><span class="w"><span>As</span></span><span class="w"><span style="transition-delay:.07s">chaves</span></span><br><span class="w"><span style="transition-delay:.14s">do</span></span><span class="w"><span class="br" style="transition-delay:.21s">seu&nbsp;lar.</span></span></h1>
+    <div class="hgrid">
+      <div><p class="fu">Sou a Valéria Carvalho, corretora em Teresópolis. Ajudo famílias a conquistar o primeiro imóvel, com ética, boas dicas e acompanhamento até o apartamento ficar pronto.</p>
+      <div class="rate fu"><span class="stars">★★★★★</span><b>5,0</b> · 28 avaliações no Google</div></div>
+    </div>
+    <div class="intent fu">
+      <a data-wa="comprar" href="#" target="_blank" rel="noopener"><div><b>Quero comprar</b><span>Inclusive o primeiro imóvel</span></div><i>→</i></a>
+      <a data-wa="alugar" href="#" target="_blank" rel="noopener"><div><b>Quero alugar</b><span>Encontre o imóvel certo</span></div><i>→</i></a>
+      <a data-wa="anunciar" href="#" target="_blank" rel="noopener"><div><b>Quero anunciar</b><span>Venda ou alugue seu imóvel</span></div><i>→</i></a>
+    </div>
+  </div></div>
+</section>
+
+<section class="sec" id="imoveis"><div class="wrap">
+  <div class="head fu"><h2 class="h2 dsp">Imóveis em <span class="br">destaque</span></h2><p>Aqui entram os imóveis que a Valéria tem disponíveis, com fotos, valores e botão direto para ela. Os cards abaixo são apenas exemplos de layout.</p></div>
+  <div class="props">
+    <article class="prop fu"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1721815693498-cc28507c0ba2?w=900&q=75&auto=format&fit=crop" alt="Casa"><span class="tag">Venda</span><span class="ill">Imagem ilustrativa</span></div><div class="tx"><h3>Casa · Teresópolis</h3><p>Exemplo de anúncio: quartos, vagas e área do imóvel aparecem aqui.</p><a class="go" data-wa="comprar" href="#" target="_blank" rel="noopener">Consultar disponíveis →</a></div></article>
+    <article class="prop fu"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1758448511320-05d7d28f4298?w=900&q=75&auto=format&fit=crop" alt="Apartamento"><span class="tag">Locação</span><span class="ill">Imagem ilustrativa</span></div><div class="tx"><h3>Apartamento · Teresópolis</h3><p>Exemplo de anúncio de locação, com valor do aluguel e condomínio.</p><a class="go" data-wa="alugar" href="#" target="_blank" rel="noopener">Consultar disponíveis →</a></div></article>
+    <article class="prop fu"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1774311237295-a65a4c1ff38a?w=900&q=75&auto=format&fit=crop" alt="Sobrado"><span class="tag">Venda</span><span class="ill">Imagem ilustrativa</span></div><div class="tx"><h3>Lançamento · Teresópolis</h3><p>Exemplo de lançamento: acompanhamento até a entrega das chaves.</p><a class="go" data-wa="comprar" href="#" target="_blank" rel="noopener">Consultar disponíveis →</a></div></article>
+  </div>
+  <p class="note fu">* Prévia: fotos e textos ilustrativos. No site final entram os imóveis reais disponíveis.</p>
+</div></section>
+
+<section class="wrap" id="proprietarios"><div class="own fu">
+  <div>
+    <span class="kick">Primeiro imóvel</span>
+    <h2 class="h2 dsp" style="margin-top:14px">Do sonho à <span class="br">chave</span> na mão.</h2>
+    <p class="l">Comprar o primeiro imóvel dá frio na barriga. A Valéria tira as dúvidas, dá as dicas certas e acompanha você em cada etapa, inclusive no período de espera até o apartamento ficar pronto.</p>
+    <a class="btn b-brass" data-wa="comprar" href="#" target="_blank" rel="noopener"><svg class="wa"><use href="#wa"/></svg>Quero meu primeiro imóvel</a>
+  </div>
+  <div class="steps">
+    <div class="step"><b>1</b><div><h4>Uma boa conversa</h4><p>Entender o que você procura e tirar todas as dúvidas.</p></div></div>
+    <div class="step"><b>2</b><div><h4>O imóvel certo</h4><p>Opções que fazem sentido para você, com dicas importantes.</p></div></div>
+    <div class="step"><b>3</b><div><h4>Acompanhamento</h4><p>Ao seu lado até a entrega das chaves.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="servicos"><div class="wrap">
+  <div class="head fu"><h2 class="h2 dsp">Como eu <span class="br">ajudo</span></h2><p>Atendimento pessoal, do primeiro contato até a entrega das chaves.</p></div>
+  <div class="list">
+    <a class="li fu" data-wa="comprar" href="#" target="_blank" rel="noopener"><span class="n">01</span><span class="t">Compra e venda</span><span class="d">Encontrar o imóvel certo, inclusive o primeiro, com segurança.</span><span class="ar">→</span></a>
+    <a class="li fu" data-wa="alugar" href="#" target="_blank" rel="noopener"><span class="n">02</span><span class="t">Locação</span><span class="d">Imóveis para alugar em Teresópolis.</span><span class="ar">→</span></a>
+    <a class="li fu" data-wa="anunciar" href="#" target="_blank" rel="noopener"><span class="n">03</span><span class="t">Anunciar seu imóvel</span><span class="d">Para quem quer vender ou alugar com uma corretora dedicada.</span><span class="ar">→</span></a>
+  </div>
+</div></section>
+
+<section class="sec" id="avaliacoes" style="padding-top:0"><div class="wrap">
+  <div class="score fu"><span class="n">5,0</span><span style="color:var(--muted);line-height:1.5"><span class="stars" style="color:#e0a83d">★★★★★</span><br>28 avaliações no Google</span></div>
+  <div class="revs">
+    <figure class="rv fu"><q>“A Valéria me ajudou a conquistar o meu primeiro apartamento. Sou grata demais!”</q><small><span>Cliente · Google</span><span class="stars" style="color:#e0a83d">★★★★★</span></small></figure>
+    <figure class="rv fu"><q>“Atendimento excelente tanto no aspecto pessoal quanto profissional. Profissional com ética e motivada.”</q><small><span>Cliente · Google</span><span class="stars" style="color:#e0a83d">★★★★★</span></small></figure>
+    <figure class="rv fu"><q>“Tirou todas as minhas dúvidas e me auxiliou durante o período de espera do meu apartamento.”</q><small><span>Cliente · Google</span><span class="stars" style="color:#e0a83d">★★★★★</span></small></figure>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="visit fu">
+  <div class="tx">
+    <h2 class="h2 dsp" style="font-size:clamp(32px,4.4vw,60px)">Vamos <span class="br">conversar?</span></h2>
+    <div class="kv"><small>Endereço</small><p>R. Francisco Sá, 185<br>Várzea · Teresópolis – RJ</p></div>
+    <div class="kv"><small>Atendimento</small><p>Com hora marcada<br>WhatsApp <span style="white-space:nowrap">(21) 99830-9243</span></p></div>
+    <div class="btns"><a class="btn b-navy" data-wa="geral" href="#" target="_blank" rel="noopener"><svg class="wa"><use href="#wa"/></svg>Falar pelo WhatsApp</a><a class="btn b-out" href="https://www.google.com/maps/search/?api=1&query=Val%C3%A9ria+Carvalho+Imobili%C3%A1ria+Teres%C3%B3polis" target="_blank" rel="noopener">Como chegar</a></div>
+  </div>
+  <div class="im" role="img" aria-label="Chaves de casa"></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <h2 class="h2 dsp fu">Vamos encontrar o<br><span class="br">seu lar?</span></h2>
+  <div class="ctas fu"><a class="btn b-brass" data-wa="comprar" href="#" target="_blank" rel="noopener">Quero comprar</a><a class="btn b-line" data-wa="alugar" href="#" target="_blank" rel="noopener">Quero alugar</a><a class="btn b-line" data-wa="anunciar" href="#" target="_blank" rel="noopener">Anunciar imóvel</a></div>
+  <div class="fc">
+    <div><small>Corretora</small><a href="#imoveis">Imóveis</a><a href="#proprietarios">Primeiro imóvel</a><a href="#avaliacoes">Clientes</a></div>
+    <div><small>Contato</small><a data-wa="geral" href="#" target="_blank" rel="noopener" style="white-space:nowrap">(21) 99830-9243</a><a href="https://www.instagram.com/valeriacarvalhoimoveis/" target="_blank" rel="noopener">@valeriacarvalhoimoveis</a></div>
+    <div><small>Endereço</small><span>R. Francisco Sá, 185<br>Várzea · Teresópolis – RJ</span></div>
+    <div><small>Atendimento</small><span>Com hora marcada</span></div>
+  </div>
+  <p class="credit">Prévia criada por <a href="https://www.instagram.com/nexo.web.b/" target="_blank" rel="noopener">Nexo Web</a></p>
+</div></footer>
+
+<a class="fwa" id="fwa" data-wa="geral" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><span class="d"><svg class="wa" style="color:#fff"><use href="#wa"/></svg></span>Falar com a Valéria</a>
+
+<script>
+(function(){
+  var N='5521998309243',M={geral:'Olá, Valéria! Vim pelo seu site e gostaria de mais informações.',comprar:'Olá, Valéria! Vim pelo seu site e quero COMPRAR um imóvel em Teresópolis.',alugar:'Olá, Valéria! Vim pelo seu site e quero ALUGAR um imóvel em Teresópolis.',anunciar:'Olá, Valéria! Vim pelo seu site e quero ANUNCIAR meu imóvel (venda/locação).'};
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.classList.add('wa-link');a.href='https://wa.me/'+N+'?text='+encodeURIComponent(M[a.dataset.wa]||M.geral)});
+  var lb=document.getElementById('lb'),ld=document.getElementById('ld'),t0=performance.now();
+  (function f(t){var p=Math.min(1,(t-t0)/1200);lb.style.width=(p*100)+'%';if(p<1)requestAnimationFrame(f);else setTimeout(function(){ld.classList.add('up');document.body.classList.remove('lock');document.body.classList.add('ready');setTimeout(function(){ld.remove()},1000)},150)})(t0);
+  var hd=document.getElementById('hd'),bg=document.getElementById('hbg'),fwa=document.getElementById('fwa');
+  function onS(){var y=scrollY;hd.classList.toggle('solid',y>innerHeight-80);fwa.classList.toggle('on',y>innerHeight*.6);if(y<innerHeight*1.2)bg.style.translate='0 '+(y*.28)+'px'}
+  addEventListener('scroll',onS,{passive:true});onS();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.fu').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+})();
+</script>
+</body>
+</html>
