@@ -4,3 +4,11 @@
   for = "/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+# Hospedagem migrou para o GitHub Pages (sem limite de publicações).
+# Links antigos nexo-previas.netlify.app/<cliente>/ redirecionam para lá.
+[[redirects]]
+  from = "/*"
+  to = "https://bernardodiascustodio2.github.io/nexo-previas/:splat"
+  status = 301
+  force = true
