@@ -405,7 +405,7 @@ $$('.lq').forEach((f,k)=>{
 // vídeos
 const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{threshold:.5});
 $$('.reel').forEach(r=>{const v=r.querySelector('video');vio.observe(v);r.addEventListener('click',()=>{const on=!r.classList.contains('sound');$$('.reel').forEach(o=>{o.classList.remove('sound');o.querySelector('video').muted=true});if(on){r.classList.add('sound');if(!v.src)v.src=v.dataset.src;v.muted=false;v.play()}})});
-const rl=$('#reels');$('#rn').onclick=()=>rl.scrollBy({left:rl.clientWidth*.8,behavior:'smooth'});$('#rp').onclick=()=>rl.scrollBy({left:-rl.clientWidth*.8,behavior:'smooth'});
+const rl=$('#reels');if(rl){$('#rn').onclick=()=>rl.scrollBy({left:rl.clientWidth*.8,behavior:'smooth'});$('#rp').onclick=()=>rl.scrollBy({left:-rl.clientWidth*.8,behavior:'smooth'})}
 // vozes
 const V=[
  {q:'A melhor barbearia de Divi. Os caras são gente boa e bons de serviço.',f:'Cliente — avaliação no Google',img:'https://images.unsplash.com/photo-1536520002442-39764a41e987?w=800&q=75&auto=format&fit=crop'},
