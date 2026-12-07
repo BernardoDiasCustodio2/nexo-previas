@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbearia D'Carvalhos · Divinópolis</title>
+<meta name="description" content="Barbearia no Centro de Divinópolis (MG): corte, barba, corte infantil e Dia do Noivo. Nota 4,9 com 247 avaliações no Google. Agende pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#08080a">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--font-display:"Anton",sans-serif;--font-sans:"Onest",sans-serif;--background:#08080a;--foreground:#f3f1ea;--surface:#111114;--surface-2:#17171b;--muted:#8a887f;--line:rgba(243,241,234,.1);--line-strong:rgba(243,241,234,.22);--accent:#c8924a;--accent-2:#ddb07a;--gutter:2.5rem;--section:9rem;--expo:cubic-bezier(.16,1,.3,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+img,video{display:block;max-width:100%}ul{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+html{font-size:16px;background:#08080a}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}:root{--gutter:16px;--section:6rem}}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:#08080a;color:#f3f1ea;font-family:var(--font-sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;font-size:1.0625rem;line-height:1.6}
+::selection{background:var(--accent);color:#08080a}
+main{position:relative;width:100%;overflow-x:hidden}
+.disp{font-family:var(--font-display);text-transform:uppercase;letter-spacing:-.01em;font-weight:400}
+.eyebrow{display:flex;align-items:center;gap:.75rem;font-size:.8125rem;line-height:1.2;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.eyebrow:before{content:"";width:.5rem;height:.5rem;border-radius:9999px;background:var(--accent);flex:none}
+.sec{padding:var(--section) var(--gutter)}
+.muted{color:var(--muted)}
+/* reveal helpers */
+.ln{display:block;overflow:hidden;padding:.16em 0 .04em;margin-top:-.16em}
+.ln>span{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .9s var(--expo),opacity .9s var(--expo)}
+.in-view .ln>span,.ln.in-view>span{transform:none;opacity:1}
+.fu{opacity:0;transform:translateY(2.2rem);transition:opacity .6s var(--expo),transform .6s var(--expo)}
+.fu.in-view{opacity:1;transform:none}
+/* preloader */
+#pre{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.75rem;padding:var(--gutter);transition:transform .65s cubic-bezier(.22,1,.36,1)}
+#pre:before{content:"";position:absolute;inset:0;z-index:-10;background:var(--background)}
+#pre .lbl,#pre .cnt{transition:opacity .3s}
+#pre .lbl{font-family:var(--font-display);font-size:1.75rem;text-transform:uppercase;line-height:1;letter-spacing:-.01em}
+#pre .cnt{font-family:var(--font-display);font-size:7.5rem;line-height:1;font-variant-numeric:tabular-nums}
+#pre .cnt i{font-style:normal;color:var(--accent)}
+#pre.fade .lbl,#pre.fade .cnt{opacity:0}#pre.wipe{transform:translateY(-100%)}#pre.done{pointer-events:none;visibility:hidden}
+@media (min-width:640px){#pre{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:1rem}}
+/* nav */
+header{position:fixed;inset-inline:0;top:0;z-index:50;pointer-events:none;transition:background .4s}
+header.solid{background:linear-gradient(to bottom,rgba(8,8,10,.92),rgba(8,8,10,0))}
+header nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;padding:1.5rem var(--gutter)}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand .mono{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:9999px;border:1px solid var(--line-strong);overflow:hidden}
+.brand .mono img{width:100%;height:100%;object-fit:cover}
+.brand span{font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);display:none}
+@media (min-width:640px) and (max-width:767px),(min-width:1280px){.brand span{display:inline}}
+.links{display:none;gap:2.5rem}
+.links a{position:relative;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.links a:after{content:"";position:absolute;bottom:-.25rem;left:0;height:1px;width:0;background:var(--accent);transition:width .35s var(--expo)}
+.links a:hover{color:var(--foreground)}.links a:hover:after{width:100%}
+.navcta{display:none;align-items:center;gap:.6rem;height:2.75rem;padding:0 1.25rem;border-radius:9999px;background:var(--accent);color:#08080a;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;transition:background .3s}
+.navcta:hover{background:var(--foreground)}
+.navcta svg{width:1.1rem;height:1.1rem}
+@media (min-width:768px){.links,.navcta{display:flex}.burger{display:none!important}}
+.burger{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.375rem;width:2.5rem;height:2.5rem;position:relative;z-index:60}
+.burger b{display:block;height:.125rem;width:1.5rem;background:var(--foreground);transition:transform .35s var(--expo),opacity .25s}
+.burger.open b:nth-child(1){transform:translateY(.5rem) rotate(45deg)}.burger.open b:nth-child(2){opacity:0}.burger.open b:nth-child(3){transform:translateY(-.5rem) rotate(-45deg)}
+#mm{position:fixed;inset:0;z-index:55;background:var(--background);display:flex;flex-direction:column;justify-content:center;padding-inline:var(--gutter);opacity:0;pointer-events:none;transition:opacity .45s ease-out}
+#mm.open{opacity:1;pointer-events:auto}
+#mm a{display:block;font-family:var(--font-display);font-size:3.25rem;text-transform:uppercase;line-height:1.1;letter-spacing:-.01em;opacity:0;transform:translateY(48px);transition:transform .42s ease-out,opacity .42s ease-out}
+#mm.open a{opacity:1;transform:none}
+#mm a.wa{color:var(--accent)}
+/* hero */
+.hero{position:relative;display:flex;flex-direction:column;min-height:100svh;overflow:hidden}
+.hero .top{position:relative;z-index:30;display:flex;flex-direction:column;gap:2rem;padding:7rem var(--gutter) 0}
+@media (min-width:640px){.hero .top{flex-direction:row;align-items:flex-start;justify-content:space-between;padding-top:8rem}}
+.roles{font-size:1.75rem;line-height:1.05}
+@media (min-width:640px){.roles{font-size:3.25rem}}
+.roles .ln:nth-child(3){color:var(--accent)}
+.hero .desc{max-width:26rem;font-size:1.0625rem;color:var(--muted)}
+@media (min-width:640px){.hero .desc{text-align:right}}
+.hero .desc b{color:var(--foreground);font-weight:500}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+@media (min-width:640px){.hero .ctas{justify-content:flex-end}}
+.btn{display:inline-flex;align-items:center;gap:.6rem;height:3.25rem;padding:0 1.6rem;border-radius:9999px;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;transition:background .3s,color .3s,transform .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn-a{background:var(--accent);color:#08080a}.btn-a:hover{background:var(--foreground)}
+.btn-l{border:1px solid var(--line-strong)}.btn-l:hover{background:var(--foreground);color:#08080a}
+.btn svg{width:1.15rem;height:1.15rem}
+.hero .portrait{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:62vh;aspect-ratio:2/3;z-index:20;pointer-events:none}
+@media (min-width:640px){.hero .portrait{height:78vh}}
+.hero .portrait .lq{position:absolute;inset:0;border-radius:1.25rem 1.25rem 0 0;pointer-events:auto}
+.hero .base{position:absolute;inset-inline:0;bottom:0;z-index:20;height:26vh;background:linear-gradient(to bottom,transparent,#08080a);pointer-events:none}
+.hero h1{position:absolute;inset-inline:0;bottom:0;transform:translateY(4%);z-index:10;display:flex;flex-direction:column;align-items:center;font-family:var(--font-display);text-transform:uppercase;line-height:.78;letter-spacing:-.01em;color:var(--accent);font-size:4.9rem}
+@media (max-width:639px){.hero{min-height:max(100svh,60rem)}.hero .portrait{height:25rem}.cue{display:none!important}.hero .ctas .btn{height:2.9rem;padding:0 1.2rem;font-size:.78rem}.hero h1{font-size:4.9rem}}
+@media (min-width:640px){.hero h1{font-size:13.5rem}}
+.hero h1 .row{display:block;white-space:nowrap;overflow:hidden;padding-top:.06em}
+.hero h1 .ch{display:inline-block;transform:translateY(100%);opacity:0;transition:transform .9s var(--expo),opacity .9s var(--expo)}
+.hero h1 .ch.on{transform:none;opacity:1}
+.cue{position:absolute;bottom:2rem;left:var(--gutter);z-index:30;display:flex;align-items:center;gap:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);opacity:0;transition:opacity .8s}
+.cue:before{content:"";width:2.5rem;height:1px;background:var(--accent)}
+.cue.on{opacity:1}
+.hd{opacity:0;transform:translateY(16px);transition:opacity .52s var(--expo),transform .52s var(--expo)}
+.hd.on{opacity:1;transform:none}
+/* liquid image */
+.lq{position:relative;overflow:hidden;background:var(--surface);border-radius:.125rem}
+.lq.bare{background:transparent}
+.lq>img,.lq>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lq .veil{position:absolute;inset:0;background:var(--background);mix-blend-mode:color;opacity:.88;transition:opacity .38s ease-out;pointer-events:none}
+.lq .glow{position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,color-mix(in srgb,var(--accent) 35%,transparent) 50%,transparent 70%);opacity:0;transition:opacity .34s ease-out;pointer-events:none}
+.lq .vig{position:absolute;inset:0;background:radial-gradient(120% 120% at 50% 120%,color-mix(in srgb,#08080a 70%,transparent),transparent 60%);pointer-events:none}
+.group:hover .lq .veil,.lq:hover .veil{opacity:0}.group:hover .lq .glow,.lq:hover .glow{opacity:1}
+@media (max-width:768px){.lq .veil{opacity:.25}}
+/* marquee */
+.marq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2rem 0}
+.marq .tr{display:flex;width:max-content;flex-wrap:nowrap;animation:marquee 26s linear infinite}
+.marq .it{display:flex;align-items:center;font-family:var(--font-display);font-size:3.25rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap}
+.marq .it:after{content:"";margin-inline:2rem;width:.625rem;height:.625rem;border-radius:9999px;background:var(--accent)}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* story */
+.grid12{display:grid;grid-template-columns:1fr;gap:3rem}
+@media (min-width:1024px){.grid12{grid-template-columns:repeat(12,1fr);gap:var(--gutter)}.c6{grid-column:span 6}.c5{grid-column:span 5}.c7{grid-column:span 7}}
+.h2s{margin-top:1.5rem;font-size:3.25rem;line-height:.95}
+@media (min-width:640px){.h2s{font-size:5rem}}
+.h2s em{font-style:normal;color:var(--accent)}
+.lead{margin-top:2rem;max-width:46ch;font-size:1.375rem;line-height:1.45;color:var(--muted)}
+.pr li{display:grid;grid-template-columns:auto 1fr;column-gap:1.5rem;border-top:1px solid var(--line);padding:2rem 0}
+.pr li:last-child{border-bottom:1px solid var(--line)}
+.pr .n{font-size:1.75rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent);line-height:1.15}
+.pr h3{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.pr p{margin-top:.75rem;max-width:44ch;color:var(--muted)}
+/* agenda */
+.shead{display:flex;flex-direction:column;gap:1.5rem}
+@media (min-width:640px){.shead{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.slabel{font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.ag{margin-top:4rem;border-top:1px solid var(--line)}
+.ag .mo{font-family:var(--font-display);text-transform:uppercase;font-size:1.75rem;color:var(--muted);padding:2rem 0 .5rem;letter-spacing:.02em}
+.ag .mo b{color:var(--accent);font-weight:400}
+.row-c{display:grid;grid-template-columns:5.2rem 1fr;gap:.25rem 1.25rem;align-items:center;border-bottom:1px solid var(--line);padding:1.5rem 0;transition:background .3s}
+@media (min-width:768px){.row-c{grid-template-columns:9rem 1fr 10rem 8rem 12rem;padding:1.75rem 0}}
+.row-c .d{font-family:var(--font-display);font-size:3rem;line-height:.9;transition:color .34s ease-out}
+.row-c .d small{display:block;font-family:var(--font-sans);font-size:.75rem;letter-spacing:.22em;color:var(--muted);margin-top:.35rem}
+.row-c h3{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+@media (min-width:768px){.row-c h3{font-size:1.75rem}}
+.row-c .t,.row-c .p{font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.row-c .p{color:var(--foreground);font-weight:600;letter-spacing:.08em;font-size:1rem}
+.row-c .meta{grid-column:2;display:flex;gap:1.25rem;align-items:baseline;flex-wrap:wrap}
+@media (min-width:768px){.row-c .meta{display:contents}}
+.row-c .go{display:inline-flex;align-items:center;justify-content:flex-end;gap:.5rem;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);transition:transform .34s ease-out}
+.row-c:hover .d{color:var(--accent)}.row-c:hover .go{transform:translateX(14px)}
+.ag-foot{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin-top:2rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.ag-foot span:before{content:"";display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);margin-right:.6rem;vertical-align:middle}
+/* cards (ventures) */
+.cards{margin-top:4rem;display:grid;grid-template-columns:1fr;column-gap:var(--gutter);row-gap:4rem}
+@media (min-width:768px){.cards{grid-template-columns:1fr 1fr}.cards li:nth-child(2n){margin-top:6rem}}
+.cards .lq{aspect-ratio:16/11;width:100%}
+.cards .meta{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1.25rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+.cards h3{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15;transition:color .34s ease-out}
+.cards .group:hover h3{color:var(--accent)}
+.cards p{margin-top:.5rem;max-width:42ch;color:var(--muted)}
+.cards .r{flex:none;text-align:right;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.cards .r b{display:block;margin-top:.5rem;font-weight:500;color:var(--accent)}
+.cards .cat{margin-top:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+/* reels */
+.reels{margin-top:4rem;display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--gutter)*-1);padding:0 var(--gutter) 1rem;scrollbar-width:none}
+.reels::-webkit-scrollbar{display:none}
+.reel{position:relative;flex:0 0 17rem;aspect-ratio:9/16;border-radius:.25rem;overflow:hidden;background:var(--surface);scroll-snap-align:start;cursor:pointer}
+@media (max-width:640px){.reel{flex-basis:15rem}}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.35),transparent 30%,transparent 55%,rgba(8,8,10,.9));pointer-events:none}
+.reel .cap{position:absolute;left:1.1rem;right:1.1rem;bottom:1.1rem;z-index:2}
+.reel .cap b{display:block;font-family:var(--font-display);font-weight:400;text-transform:uppercase;font-size:1.75rem;line-height:1}
+.reel .cap small{display:block;margin-top:.4rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.reel .snd{position:absolute;top:.9rem;right:.9rem;z-index:2;width:2.25rem;height:2.25rem;border-radius:50%;border:1px solid var(--line-strong);background:rgba(8,8,10,.45);display:grid;place-items:center;font-size:.7rem;letter-spacing:.1em}
+.reel.sound .snd{background:var(--accent);color:#08080a;border-color:var(--accent)}
+.rnav{display:flex;gap:.6rem}
+.rnav button{width:3rem;height:3rem;border-radius:50%;border:1px solid var(--line-strong);transition:background .3s,color .3s}
+.rnav button:hover{background:var(--accent);color:#08080a;border-color:var(--accent)}
+/* impact */
+.stats{margin-top:4rem;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+@media (min-width:640px){.stats{grid-template-columns:1fr 1fr}.stats>div:nth-child(2n){border-left:1px solid var(--line);padding-left:2rem}}
+@media (min-width:1024px){.stats{grid-template-columns:repeat(4,1fr)}.stats>div{padding:3rem 0}.stats>div:nth-child(2n){border-left:0;padding-left:0}.stats>div:not(:first-child){border-left:1px solid var(--line);padding-left:2rem}}
+.stats>div{display:flex;flex-direction:column;gap:1rem;border-bottom:1px solid var(--line);padding:2.5rem 0}
+.stats dd{font-family:var(--font-display);font-size:7.5rem;line-height:1;letter-spacing:-.01em;transition:color .34s ease-out}
+.stats>div:hover dd{color:var(--accent)}
+.stats dt{max-width:20ch;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+/* turmas */
+.wall{margin-top:4rem;columns:2;column-gap:var(--gutter)}
+@media (min-width:1024px){.wall{columns:4}}
+.wall .lq{position:relative;break-inside:avoid;margin-bottom:var(--gutter)}
+.wall .lq img{position:relative;height:auto}
+/* voices */
+.vsel button{width:100%;display:flex;align-items:baseline;gap:1.25rem;border-top:1px solid var(--line);padding:1.75rem 0;text-align:left}
+.vsel li:last-child button{border-bottom:1px solid var(--line)}
+.vsel .i{font-size:.8125rem;font-variant-numeric:tabular-nums;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.vsel .nm{display:block;font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15;color:var(--muted);transition:color .3s}
+.vsel .rl{display:block;margin-top:.25rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.vsel .bar{margin-left:auto;align-self:center;height:1px;width:0;background:var(--accent);transition:width .4s var(--expo)}
+.vsel button.on .i{color:var(--accent)}.vsel button.on .nm{color:var(--foreground)}.vsel button.on .bar{width:2.5rem}
+.vpanel{display:grid;grid-template-columns:1fr;gap:2rem}
+@media (min-width:640px){.vpanel{grid-template-columns:1fr auto;align-items:start}}
+.vpanel blockquote{order:2}
+@media (min-width:640px){.vpanel blockquote{order:1}.vpanel .lq{order:2;width:16rem}}
+.vpanel .lq{order:1;aspect-ratio:4/5;width:100%}
+.vq{max-width:30ch;font-size:1.75rem;font-weight:500;line-height:1.3;letter-spacing:-.01em}
+.vq .w{display:inline-block;opacity:0;transform:translateY(18px)}
+.vq .w.on{opacity:1;transform:none;transition:opacity .52s cubic-bezier(.165,.84,.44,1),transform .52s cubic-bezier(.165,.84,.44,1)}
+.vpanel footer{margin-top:2rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+/* faq */
+.faq details{border-top:1px solid var(--line);padding:1.75rem 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1.5rem;font-size:1.5rem;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-family:var(--font-display);color:var(--accent);font-size:2rem;line-height:.8;transition:transform .3s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{margin-top:.9rem;max-width:56ch;color:var(--muted)}
+/* contact */
+#contato{padding-top:var(--section);padding-inline:var(--gutter)}
+.big{margin-top:1.5rem;max-width:18ch;font-size:5rem;line-height:.95}
+@media (min-width:640px){.big{font-size:7.5rem}}
+.mail{margin-top:3rem;display:inline-flex;align-items:baseline;gap:.75rem;font-size:1.75rem;font-weight:600;letter-spacing:-.01em;transition:transform .34s ease-out,color .34s ease-out}
+@media (min-width:640px){.mail{font-size:5rem;gap:1rem}}
+.mail i{font-style:normal;color:var(--accent)}
+.mail:hover{transform:translateX(14px);color:var(--accent)}
+.loc{margin-top:4rem;display:grid;grid-template-columns:1fr;gap:var(--gutter)}
+@media (min-width:768px){.loc{grid-template-columns:1fr 1fr}}
+.loc .lq{aspect-ratio:16/10}
+.loc .kv div{border-top:1px solid var(--line);padding:1.5rem 0}
+.loc .kv small{display:block;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--accent);margin-bottom:.5rem}
+.loc .kv p{font-size:1.375rem;line-height:1.35}
+.fbar{margin-top:var(--section);border-top:1px solid var(--line);padding:3rem 0 calc(7rem + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr;gap:2.5rem}
+@media (min-width:1024px){.fbar{grid-template-columns:repeat(12,1fr);padding-bottom:3rem}.fbar .a{grid-column:span 6}.fbar .b{grid-column:span 3}.fbar .c{grid-column:span 3;text-align:right}}
+.fbar .sig{font-family:var(--font-display);font-size:3.25rem;text-transform:uppercase;line-height:1;letter-spacing:-.01em}
+.fbar .tag{margin-top:1rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.fbar ul a{position:relative;display:inline-flex;align-items:center;color:var(--muted);transition:color .3s;line-height:2}
+.fbar ul a:before{content:"";height:1px;width:0;background:var(--accent);margin-right:0;transition:width .35s var(--expo),margin .35s}
+.fbar ul a:hover{color:var(--foreground)}.fbar ul a:hover:before{width:1.5rem;margin-right:.6rem}
+.fbar .c p{font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);line-height:1.9}
+.fbar .c a{color:var(--foreground)}
+.fwa{position:fixed;right:var(--gutter);bottom:calc(1.25rem + env(safe-area-inset-bottom));z-index:45;display:flex;align-items:center;gap:.6rem;height:3.5rem;padding:0 1.4rem 0 1.1rem;border-radius:9999px;background:var(--accent);color:#08080a;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;box-shadow:0 1rem 2.5rem -1rem rgba(200,146,74,.6);transform:translateY(calc(100% + 3rem));transition:transform .5s var(--expo)}
+.fwa.on{transform:none}.fwa svg{width:1.35rem;height:1.35rem}
+@media (min-width:640px){.fwa{height:3.25rem}}
+@media (prefers-reduced-motion:reduce){#pre{display:none}.marq .tr{animation:none}.ln>span,.fu,.hd,.hero h1 .ch,.vq .w,.cue{transition:none!important;opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.43 9.44-9.43a9.4 9.4 0 0 1 9.43 9.44c0 5.2-4.23 9.43-9.45 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.79.58.69 5.67.69 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.4 11.4 0 0 0 5.42 1.38h.01c6.26 0 11.36-5.09 11.36-11.36 0-3.03-1.18-5.89-3.33-8.03"/></symbol>
+<filter id="lqf" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1"/></filter>
+</svg>
+<div id="pre" aria-hidden="true"><span class="lbl">Barbearia D'Carvalhos</span><span class="cnt"><span id="pc">0</span><i>%</i></span></div>
+<header id="hd"><nav>
+  <a class="brand" href="#top"><span class="mono" style="font-family:var(--font-display);font-size:1.1rem;color:var(--accent)">DC</span><span>Barbearia D'Carvalhos</span></a>
+  <ul class="links"><li><a href="#experiencia">Experiência</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#vozes">Clientes</a></li><li><a href="#contato">Visite</a></li></ul>
+  <a class="navcta wa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar</a>
+  <button class="burger" id="bg" aria-label="Menu"><b></b><b></b><b></b></button>
+</nav></header>
+<div id="mm"><a href="#experiencia">Experiência</a><a href="#servicos">Serviços</a><a href="#vozes">Clientes</a><a href="#contato">Visite</a><a class="wa" href="#" target="_blank" rel="noopener">Agendar ↗</a></div>
+<main>
+<section class="hero" id="top">
+  <div class="top">
+    <h2 class="roles disp" id="roles"><span class="ln"><span>Corte.</span></span><span class="ln"><span>Barba.</span></span><span class="ln"><span>Tradição.</span></span></h2>
+    <div class="hd" id="hdesc">
+      <p class="desc">Barbearia no Centro de Divinópolis. <b>Nota 4,9 com 247 avaliações no Google</b> e cliente que corta com a gente há anos.</p>
+      <div class="ctas"><a class="btn btn-a wa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar horário</a><a class="btn btn-l" href="#servicos">Ver serviços</a></div>
+    </div>
+  </div>
+  <div class="portrait"><figure class="lq bare" data-scale="30"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=1000&q=75&auto=format&fit=crop" alt="Barbeiro fazendo acabamento com navalha"></figure></div>
+  <div class="base"></div>
+  <h1 id="name" aria-label="Barbearia D'Carvalhos"><span class="row" data-l="Barbearia"></span><span class="row" data-l="D'Carvalhos"></span></h1>
+  <div class="cue" id="cue">Role para entrar</div>
+</section>
+<section class="marq" aria-label="Serviços"><div class="tr" id="mq"></div></section>
+<section class="sec" id="experiencia">
+  <div class="grid12">
+    <div class="c6">
+      <div class="eyebrow">A experiência</div>
+      <h2 class="h2s disp rv" style="max-width:16ch"><span class="ln"><span>Barbearia</span></span><span class="ln"><span><em>de verdade.</em></span></span></h2>
+      <p class="lead fu">Ambiente com cara de barbearia, trilha sonora boa, uma bebida enquanto você espera e barbeiros que capricham em cada detalhe. Não é à toa que tem cliente chamando a D'Carvalhos de a melhor de Divi.</p>
+    </div>
+    <div class="c6" style="padding-top:.5rem">
+      <ul class="pr">
+        <li class="fu"><span class="n">01</span><div><h3>Corte no detalhe</h3><p>Do degradê ao clássico, cada corte é feito com calma e atenção ao acabamento.</p></div></li>
+        <li class="fu"><span class="n">02</span><div><h3>Barba bem feita</h3><p>Desenho, acabamento e aquele cuidado que faz diferença no visual.</p></div></li>
+        <li class="fu"><span class="n">03</span><div><h3>Do pai ao filho</h3><p>Tem cliente que traz o filho desde os dois anos de idade. Aqui a família inteira é bem atendida.</p></div></li>
+        <li class="fu"><span class="n">04</span><div><h3>Dia do Noivo</h3><p>Visual alinhado para o grande dia, com os amigos por perto.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="sec" id="servicos">
+  <div class="shead">
+    <div><div class="eyebrow">Serviços</div><h2 class="h2s disp rv" style="max-width:14ch"><span class="ln"><span>Escolha o seu</span></span><span class="ln"><span><em>e agende.</em></span></span></h2></div>
+    <span class="slabel">Agendamento pelo WhatsApp</span>
+  </div>
+  <ul class="cards">
+    <li class="fu"><article class="group"><a class="wa" data-s="um corte de cabelo" href="#" target="_blank" rel="noopener"><figure class="lq" data-scale="28"><img loading="lazy" src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=1200&q=75&auto=format&fit=crop" alt="Corte de cabelo na tesoura"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure></a><div class="meta"><div><h3>Corte de cabelo</h3><p>Máquina, tesoura ou os dois. Você diz o estilo e o barbeiro acerta no detalhe.</p></div><div class="r">Corte<b>Agendar ↗</b></div></div></article></li>
+    <li class="fu"><article class="group"><a class="wa" data-s="a barba" href="#" target="_blank" rel="noopener"><figure class="lq" data-scale="28"><img loading="lazy" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1200&q=75&auto=format&fit=crop" alt="Cliente na cadeira do barbeiro"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure></a><div class="meta"><div><h3>Barba</h3><p>Desenho e acabamento para a barba ficar alinhada do jeito que você gosta.</p></div><div class="r">Barba<b>Agendar ↗</b></div></div></article></li>
+    <li class="fu"><article class="group"><a class="wa" data-s="um corte infantil" href="#" target="_blank" rel="noopener"><figure class="lq" data-scale="28"><img loading="lazy" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=1200&q=75&auto=format&fit=crop" alt="Barbeiro finalizando corte"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure></a><div class="meta"><div><h3>Corte infantil</h3><p>Paciência e capricho para a criançada sair satisfeita, e o pai também.</p></div><div class="r">Kids<b>Agendar ↗</b></div></div></article></li>
+    <li class="fu"><article class="group"><a class="wa" data-s="o Dia do Noivo" href="#" target="_blank" rel="noopener"><figure class="lq" data-scale="28"><img loading="lazy" src="https://images.unsplash.com/photo-1781768526571-ef9c333279c7?w=1200&q=75&auto=format&fit=crop" alt="Interior de barbearia clássica"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure></a><div class="meta"><div><h3>Dia do Noivo</h3><p>Corte, barba e um momento especial antes do casamento. Chame para combinar.</p></div><div class="r">Evento<b>Combinar ↗</b></div></div></article></li>
+  </ul>
+</section>
+<section class="sec" id="numeros">
+  <div class="shead"><div><div class="eyebrow">No Google</div><h2 class="h2s disp rv"><span class="ln"><span>Quem vem, recomenda.</span></span></h2></div></div>
+  <dl class="stats">
+    <div class="fu"><dd>4,9</dd><dt>de nota média no Google</dt></div>
+    <div class="fu"><dd>247</dd><dt>avaliações de clientes</dt></div>
+    <div class="fu"><dd>238</dd><dt>avaliações com cinco estrelas</dt></div>
+    <div class="fu"><dd>460</dd><dt>Rua Paraíba, no Centro de Divinópolis</dt></div>
+  </dl>
+</section>
+<section class="sec" id="vozes">
+  <div class="shead"><div><div class="eyebrow">Clientes</div><h2 class="h2s disp rv"><span class="ln"><span>O que eles dizem.</span></span></h2></div></div>
+  <div class="grid12" style="margin-top:4rem">
+    <div class="c5"><ul class="vsel" id="vsel">
+      <li><button class="on" data-i="0"><span class="i">01</span><span><span class="nm">A melhor de Divi</span><span class="rl">Cliente · Google</span></span><span class="bar"></span></button></li>
+      <li><button data-i="1"><span class="i">02</span><span><span class="nm">Atendimento nota 10</span><span class="rl">Cliente · Google</span></span><span class="bar"></span></button></li>
+      <li><button data-i="2"><span class="i">03</span><span><span class="nm">Desde os dois anos</span><span class="rl">Cliente · Google</span></span><span class="bar"></span></button></li>
+      <li><button data-i="3"><span class="i">04</span><span><span class="nm">Atendimento humanizado</span><span class="rl">Cliente · Google</span></span><span class="bar"></span></button></li>
+    </ul></div>
+    <div class="c7"><div class="vpanel">
+      <blockquote><p class="vq" id="vq"></p><footer id="vf"></footer></blockquote>
+      <figure class="lq fu" data-scale="22"><img id="vimg" src="https://images.unsplash.com/photo-1536520002442-39764a41e987?w=800&q=75&auto=format&fit=crop" alt="Ambiente da barbearia"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+    </div></div>
+  </div>
+</section>
+<footer id="contato">
+  <div class="eyebrow">Bora?</div>
+  <h2 class="big disp rv"><span class="ln"><span>Bora dar um tapa</span></span><span class="ln"><span>no <em style="font-style:normal;color:var(--accent)">visual?</em></span></span></h2>
+  <p class="lead fu">Chame no WhatsApp, escolha o horário e venha viver a experiência de uma barbearia de verdade.</p>
+  <a class="mail wa" href="#" target="_blank" rel="noopener">(37) 99928-8826 <i>↗</i></a>
+  <div class="loc">
+    <figure class="lq fu" data-scale="22"><img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1200&q=75&auto=format&fit=crop" alt="Cadeira de barbeiro"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+    <div class="kv fu">
+      <div><small>Endereço</small><p>Rua Paraíba, 460 · Centro<br>Divinópolis – MG</p></div>
+      <div><small>Agendamento</small><p>Pelo WhatsApp<br>(37) 99928-8826</p></div>
+      <div style="border-bottom:1px solid var(--line)"><small>Como chegar</small><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+D%27Carvalhos+Rua+Para%C3%ADba+460+Divin%C3%B3polis" target="_blank" rel="noopener" style="border-bottom:1px solid var(--accent)">Abrir no Google Maps ↗</a></p></div>
+    </div>
+  </div>
+  <div class="fbar">
+    <div class="a"><p class="sig">D'Carvalhos</p><p class="tag">Barbearia de verdade · Divinópolis</p></div>
+    <nav class="b" aria-label="Redes"><ul><li><a href="https://www.instagram.com/dcarvalhosbarbearia/" target="_blank" rel="noopener">Instagram</a></li><li><a class="wa" href="#" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#servicos">Serviços</a></li></ul></nav>
+    <div class="c"><p>Prévia criada por <a href="https://www.instagram.com/nexo.web.b/" target="_blank" rel="noopener">Nexo Web</a></p><p>Fotos ilustrativas: na versão final usamos as fotos da sua barbearia</p></div>
+  </div>
+</footer>
+</main>
+<a class="fwa wa" id="fwa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar</a>
+<script type="importmap">{"imports":{"lenis":"https://cdn.jsdelivr.net/npm/lenis@1.3.19/dist/lenis.mjs"}}</script>
+<script>
+// WhatsApp
+(function(){var N='5537999288826';document.querySelectorAll('.wa').forEach(function(a){var c=a.getAttribute('data-s');var t=c?'Olá! Vim pelo site da D\'Carvalhos e quero agendar '+c+'.':'Olá! Vim pelo site da D\'Carvalhos e quero agendar um horário.';a.href='https://wa.me/'+N+'?text='+encodeURIComponent(t)})})();
+// grid adaptativo acima de 1920
+(function(){function g(){var w=innerWidth,r=((1920-w)/1920)*100*.6666,s=16-(16*r)/100;if(s>16)document.documentElement.style.fontSize=s+'px';else document.documentElement.style.removeProperty('font-size')}g();addEventListener('resize',g)})();
+</script>
+<script type="module">
+let lenis=null;
+try{const m=await import('lenis');lenis=new m.default({smoothWheel:true});window.lenis=lenis;const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}catch(e){}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// letras do nome
+$$('#name .row').forEach(r=>{r.innerHTML=[...r.dataset.l].map(c=>'<span class="ch">'+c+'</span>').join('')});
+// marquee
+const words=['Corte','Barba','Corte infantil','Dia do Noivo','Centro de Divinópolis','Nota 4,9 no Google','Barbearia de verdade'];
+$('#mq').innerHTML=[...words,...words].map(w=>'<span class="it">'+w+'</span>').join('');
+// preloader
+const pre=$('#pre'),pc=$('#pc');
+function heroIn(base){
+  $$('#name .row').forEach((r,li)=>[...r.children].forEach((c,i)=>setTimeout(()=>c.classList.add('on'),base+li*240+i*52)));
+  $$('#roles .ln').forEach((l,i)=>setTimeout(()=>l.classList.add('in-view'),base+200+i*80));
+  setTimeout(()=>$('#hdesc').classList.add('on'),base+400);
+  setTimeout(()=>$('#cue').classList.add('on'),base+900);
+}
+if(RM){pre.classList.add('done');heroIn(0)}else{
+  lenis&&lenis.stop();scrollTo(0,0);
+  const D=1600,t0=performance.now();
+  (function tick(t){const p=Math.min(1,(t-t0)/D);pc.textContent=Math.round(p*100);if(p<1)requestAnimationFrame(tick);else{pre.classList.add('fade');setTimeout(()=>{pre.classList.add('wipe');heroIn(250);setTimeout(()=>{pre.classList.add('done');lenis&&lenis.start()},650)},350)}})(t0);
+}
+// reveals ao rolar
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in-view');io.unobserve(el)}}),{threshold:0});
+$$('.rv').forEach(h=>{h.querySelectorAll('.ln>span').forEach((s,i)=>s.style.transitionDelay=(i*90)+'ms');io.observe(h)});
+const groups=[['.pr .fu',90],['.cards .fu',120],['.stats .fu',110],['.ag .fu',40],['.wall .fu',60]];
+groups.forEach(([s,st])=>$$(s).forEach((el,i)=>{el.style.transitionDelay=(s==='.cards .fu'?(i%2)*120:(s==='.wall .fu'?(i%4)*st:Math.min(i,8)*st))+'ms'}));
+$$('.fu').forEach(el=>io.observe(el));
+// header
+const hd=$('#hd'),fwa=$('#fwa');
+function onS(){const y=scrollY;hd.classList.toggle('solid',y>40);fwa.classList.toggle('on',y>innerHeight*.8)}
+addEventListener('scroll',onS,{passive:true});onS();
+// âncoras suaves
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const t=id.length>1&&document.querySelector(id);if(!t)return;e.preventDefault();closeM();lenis?lenis.scrollTo(t,{offset:-10}):t.scrollIntoView({behavior:'smooth'})}));
+// menu mobile
+const bg=$('#bg'),mm=$('#mm');function closeM(){bg.classList.remove('open');mm.classList.remove('open')}
+bg.addEventListener('click',()=>{const o=!mm.classList.contains('open');bg.classList.toggle('open',o);mm.classList.toggle('open',o);[...mm.children].forEach((a,i)=>a.style.transitionDelay=o?(120+i*60)+'ms':'0ms')});
+$$('#mm a').forEach(a=>a.addEventListener('click',closeM));
+// liquid (mola tension 140 / friction 13)
+const fine=matchMedia('(hover:hover) and (min-width:769px)').matches;
+const svgNS='http://www.w3.org/2000/svg',defs=document.querySelector('svg[aria-hidden]');
+$$('.lq').forEach((f,k)=>{
+  const id='lq'+k,base=document.getElementById('lqf').cloneNode(true);base.id=id;defs.appendChild(base);
+  const turb=base.querySelector('feTurbulence'),disp=base.querySelector('feDisplacementMap');
+  if(!fine)return;
+  const media=f.querySelector('img,video');if(media)media.style.filter='url(#'+id+')';
+  const max=+(f.dataset.scale||24);let x=0,v=0,target=0,run=false;
+  function step(){const a=-140*(x-target)-13*v;v+=a/60;x+=v/60;disp.setAttribute('scale',(1+x*(max-1)).toFixed(2));turb.setAttribute('baseFrequency',(0.009+x*0.013).toFixed(4));if(Math.abs(v)>.001||Math.abs(x-target)>.001)requestAnimationFrame(step);else{run=false;x=target}}
+  function go(t){target=t;if(!run){run=true;requestAnimationFrame(step)}}
+  const host=f.closest('.group')||f;host.addEventListener('mouseenter',()=>go(1));host.addEventListener('mouseleave',()=>go(0));
+});
+// vídeos
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{threshold:.5});
+$$('.reel').forEach(r=>{const v=r.querySelector('video');vio.observe(v);r.addEventListener('click',()=>{const on=!r.classList.contains('sound');$$('.reel').forEach(o=>{o.classList.remove('sound');o.querySelector('video').muted=true});if(on){r.classList.add('sound');if(!v.src)v.src=v.dataset.src;v.muted=false;v.play()}})});
+const rl=$('#reels');$('#rn').onclick=()=>rl.scrollBy({left:rl.clientWidth*.8,behavior:'smooth'});$('#rp').onclick=()=>rl.scrollBy({left:-rl.clientWidth*.8,behavior:'smooth'});
+// vozes
+const V=[
+ {q:'A melhor barbearia de Divi. Os caras são gente boa e bons de serviço.',f:'Cliente — avaliação no Google',img:'https://images.unsplash.com/photo-1536520002442-39764a41e987?w=800&q=75&auto=format&fit=crop'},
+ {q:'O ambiente é muito agradável, com uma decoração bem apropriada para uma barbearia. O atendimento é nota 10.',f:'Cliente — avaliação no Google',img:'https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?w=800&q=75&auto=format&fit=crop'},
+ {q:'Meu filho corta cabelo desde os dois anos de idade, e meu marido também. São muito bem atendidos.',f:'Cliente — avaliação no Google',img:'https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=800&q=75&auto=format&fit=crop'},
+ {q:'A melhor barbearia da cidade. Atendimento humanizado, focado em atender a necessidade do cliente.',f:'Cliente — avaliação no Google',img:'https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=800&q=75&auto=format&fit=crop'}];
+const vq=$('#vq'),vf=$('#vf'),vimg=$('#vimg');
+function showV(i){const d=V[i];vq.innerHTML=('“'+d.q+'”').split(' ').map(w=>'<span class="w">'+w+'</span>').join(' ');vf.textContent=d.f;vimg.src=d.img;
+  [...vq.children].forEach((w,j)=>setTimeout(()=>w.classList.add('on'),30+j*22))}
+showV(0);
+$$('#vsel button').forEach(b=>{const act=()=>{if(b.classList.contains('on'))return;$$('#vsel button').forEach(o=>o.classList.remove('on'));b.classList.add('on');showV(+b.dataset.i)};b.addEventListener('mouseenter',()=>fine&&act());b.addEventListener('focus',act);b.addEventListener('click',act)});
+</script>
+</body>
+</html>
