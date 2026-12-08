@@ -153,6 +153,7 @@ footer .credit a{text-decoration:underline}
 .fwa .d{width:30px;height:30px;border-radius:50%;background:#25D366;display:grid;place-items:center}
 @media(min-width:900px){.fwa{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fu{opacity:1;transform:none}}
+@media(max-width:700px){footer a:not(.btn),header nav a{position:relative}footer a:not(.btn)::before{content:"";position:absolute;left:-6px;right:-6px;top:-9px;bottom:-9px}}
 </style>
 </head>
 <body>
@@ -289,7 +290,7 @@ footer .credit a{text-decoration:underline}
 
   // header + floating button
   var hd=document.getElementById('hd'),fwa=document.getElementById('fwa');
-  function onS(){var y=scrollY;hd.classList.toggle('solid',y>innerHeight-80);fwa.classList.toggle('on',y>innerHeight*.6)}
+  function onS(){var y=scrollY;hd.classList.toggle('solid',y>60);fwa.classList.toggle('on',y>innerHeight*.6)}
   addEventListener('scroll',onS,{passive:true});onS();
 
   // reveal

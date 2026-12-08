@@ -198,6 +198,7 @@ footer.site .cr{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padd
 .fwa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;height:56px;padding:0 22px 0 18px;border-radius:999px;background:#25d366;color:#fff;font-weight:700;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transform:translateY(calc(100% + 40px));transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .fwa.on{transform:none}.fwa svg{width:24px;height:24px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fu{opacity:1;transform:none}.hero h1 span em{transform:none}}
+@media(max-width:700px){footer a:not(.btn),header nav a{position:relative}footer a:not(.btn)::before{content:"";position:absolute;left:-6px;right:-6px;top:-9px;bottom:-9px}}
 </style>
 </head>
 <body>
